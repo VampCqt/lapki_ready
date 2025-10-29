@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Бронирование — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="booking-hero">
+            <div class="container">
+                <div class="booking-hero__content">
+                    <h1 class="booking-hero__title">Бронирование услуги</h1>
+                    <p class="booking-hero__subtitle">Заполните форму для бронирования услуги ситтера</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-content">
+            <div class="container">
+                <div class="booking-layout">
+                    <div class="booking-main">
+                        <form class="booking-form">
+                            <div class="form-section">
+                                <h2 class="form-section__title">Выбор ситтера</h2>
+                                <div class="sitter-selection">
+                                    <div class="sitter-selection__card">
+                                        <img src="assets/images/icons/ava.jpg" alt="Михаил">
+                                        <div class="sitter-selection__info">
+                                            <h3>Анна Петрова</h3>
+                                            <p>Центр • 2 км от вас</p>
+                                            <div class="sitter-selection__rating">
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <span>4.9 (127 отзывов)</span>
+                                            </div>
+                                        </div>
+                                        <button type="button" class="btn btn--outline btn--small">Изменить</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="form-section__title">Информация о питомце</h2>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label class="form-label">Имя питомца *</label>
+                                        <input type="text" class="form-input" placeholder="Введите имя питомца" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Тип животного *</label>
+                                        <select class="form-select" required>
+                                            <option value="">Выберите тип</option>
+                                            <option value="dog">Собака</option>
+                                            <option value="cat">Кошка</option>
+                                            <option value="other">Другое</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Порода</label>
+                                        <input type="text" class="form-input" placeholder="Введите породу">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Возраст</label>
+                                        <input type="number" class="form-input" placeholder="Возраст в годах">
+                                    </div>
+                                    <div class="form-group form-group--full">
+                                        <label class="form-label">Особенности питомца</label>
+                                        <textarea class="form-textarea" placeholder="Опишите особенности характера, привычки, медицинские показания и т.д." rows="4"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="form-section__title">Выбор услуги и дат</h2>
+                                <div class="service-selection">
+                                    <div class="service-options">
+                                        <label class="service-option">
+                                            <input type="radio" name="service" value="boarding" checked>
+                                            <div class="service-option__card">
+                                                <div class="service-option__icon">
+                                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/>
+                                                    </svg>
+                                                </div>
+                                                <div class="service-option__content">
+                                                    <h4>Передержка</h4>
+                                                    <p>Полный уход за питомцем</p>
+                                                    <span class="service-option__price">800₽/день</span>
+                                                </div>
+                                            </div>
+                                        </label>
+                                        <label class="service-option">
+                                            <input type="radio" name="service" value="walking">
+                                            <div class="service-option__card">
+                                                <div class="service-option__icon">
+                                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3 4-3 9-3 9 1.34 9 3z"/>
+                                                        <path d="M3 5c0 1.66 4 3 9 3s9-1.34 9-3-4-3-9-3-9 1.34-9 3z"/>
+                                                        <path d="M3 19c0 1.66 4 3 9 3s9-1.34 9-3-4-3-9-3-9 1.34-9 3z"/>
+                                                    </svg>
+                                                </div>
+                                                <div class="service-option__content">
+                                                    <h4>Выгул</h4>
+                                                    <p>Прогулка с питомцем</p>
+                                                    <span class="service-option__price">300₽/час</span>
+                                                </div>
+                                            </div>
+                                        </label>
+                                        <label class="service-option">
+                                            <input type="radio" name="service" value="grooming">
+                                            <div class="service-option__card">
+                                                <div class="service-option__icon">
+                                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                    </svg>
+                                                </div>
+                                                <div class="service-option__content">
+                                                    <h4>Груминг</h4>
+                                                    <p>Уход за шерстью</p>
+                                                    <span class="service-option__price">1500₽</span>
+                                                </div>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="date-selection">
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label class="form-label">Дата начала *</label>
+                                            <input type="date" class="form-input" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Дата окончания *</label>
+                                            <input type="date" class="form-input" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Время начала</label>
+                                            <input type="time" class="form-input">
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Время окончания</label>
+                                            <input type="time" class="form-input">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="form-section__title">Контактная информация</h2>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label class="form-label">Ваше имя *</label>
+                                        <input type="text" class="form-input" placeholder="Введите ваше имя" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Телефон *</label>
+                                        <input type="tel" class="form-input" placeholder="+7 (999) 123-45-67" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Email *</label>
+                                        <input type="email" class="form-input" placeholder="your@email.com" required>
+                                    </div>
+                                    <div class="form-group form-group--full">
+                                        <label class="form-label">Адрес</label>
+                                        <input type="text" class="form-input" placeholder="Адрес для передачи питомца">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="form-section__title">Дополнительные услуги</h2>
+                                <div class="addon-services">
+                                    <label class="addon-service">
+                                        <input type="checkbox" name="addons" value="photos">
+                                        <div class="addon-service__card">
+                                            <div class="addon-service__content">
+                                                <h4>Ежедневные фото</h4>
+                                                <p>Получайте фото и видео вашего питомца каждый день</p>
+                                            </div>
+                                            <span class="addon-service__price">+200₽</span>
+                                        </div>
+                                    </label>
+                                    <label class="addon-service">
+                                        <input type="checkbox" name="addons" value="vet">
+                                        <div class="addon-service__card">
+                                            <div class="addon-service__content">
+                                                <h4>Ветеринарная консультация</h4>
+                                                <p>Консультация ветеринара при необходимости</p>
+                                            </div>
+                                            <span class="addon-service__price">+500₽</span>
+                                        </div>
+                                    </label>
+                                    <label class="addon-service">
+                                        <input type="checkbox" name="addons" value="pickup">
+                                        <div class="addon-service__card">
+                                            <div class="addon-service__content">
+                                                <h4>Доставка питомца</h4>
+                                                <p>Забрать и привезти питомца домой</p>
+                                            </div>
+                                            <span class="addon-service__price">+300₽</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h2 class="form-section__title">Комментарии</h2>
+                                <div class="form-group">
+                                    <label class="form-label">Дополнительные пожелания</label>
+                                    <textarea class="form-textarea" placeholder="Укажите любые особые требования или пожелания" rows="4"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn--outline">Назад</button>
+                                <button type="submit" class="btn btn--primary">Забронировать</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="booking-sidebar">
+                        <div class="booking-summary">
+                            <h3 class="booking-summary__title">Сводка заказа</h3>
+                            <div class="booking-summary__content">
+                                <div class="summary-item">
+                                    <span class="summary-item__label">Услуга</span>
+                                    <span class="summary-item__value">Передержка</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-item__label">Период</span>
+                                    <span class="summary-item__value">15-17 дек 2024</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-item__label">Количество дней</span>
+                                    <span class="summary-item__value">3 дня</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-item__label">Ситтер</span>
+                                    <span class="summary-item__value">Анна Петрова</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-item__label">Базовая стоимость</span>
+                                    <span class="summary-item__value">2,400₽</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="summary-item__label">Доп. услуги</span>
+                                    <span class="summary-item__value">+200₽</span>
+                                </div>
+                                <div class="summary-item summary-item--total">
+                                    <span class="summary-item__label">Итого</span>
+                                    <span class="summary-item__value">2,600₽</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="booking-info">
+                            <h3 class="booking-info__title">Важная информация</h3>
+                            <div class="booking-info__content">
+                                <div class="info-item">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M12 6v6l4 2"/>
+                                    </svg>
+                                    <span>Бронирование подтверждается в течение 2 часов</span>
+                                </div>
+                                <div class="info-item">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M9 12l2 2 4-4"/>
+                                        <path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9 9 4.03 9 9z"/>
+                                    </svg>
+                                    <span>Отмена возможна за 24 часа до начала</span>
+                                </div>
+                                <div class="info-item">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    </svg>
+                                    <span>Страхование питомца включено</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

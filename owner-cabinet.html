@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Личный кабинет — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="cabinet-hero">
+            <div class="container">
+                <div class="cabinet-hero__content">
+                    <div class="cabinet-hero__info">
+                        <h1 class="cabinet-hero__title">Добро пожаловать, Анна!</h1>
+                        <p class="cabinet-hero__subtitle">Управляйте своими питомцами и бронированиями</p>
+                    </div>
+                    <div class="cabinet-hero__stats">
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">2</span>
+                                <span class="stat-card__label">Питомца</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">12</span>
+                                <span class="stat-card__label">Бронирований</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">4.8</span>
+                                <span class="stat-card__label">Рейтинг</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cabinet-content">
+            <div class="container">
+                <div class="cabinet-layout">
+                    <div class="cabinet-sidebar">
+                        <nav class="cabinet-nav">
+                            <a href="#pets" class="cabinet-nav__item cabinet-nav__item--active">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/>
+                                </svg>
+                                <span>Мои питомцы</span>
+                            </a>
+                            <a href="#bookings" class="cabinet-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                                <span>Бронирования</span>
+                            </a>
+                            <a href="#reviews" class="cabinet-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>Отзывы</span>
+                            </a>
+                            <a href="#settings" class="cabinet-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                                </svg>
+                                <span>Настройки</span>
+                            </a>
+                        </nav>
+                    </div>
+
+                    <div class="cabinet-main">
+                        <div class="cabinet-section" id="pets">
+                            <div class="cabinet-section__header">
+                                <h2 class="cabinet-section__title">Мои питомцы</h2>
+                                <button class="btn btn--primary">Добавить питомца</button>
+                            </div>
+                            <div class="pets-grid">
+                                <div class="pet-card">
+                                    <div class="pet-card__image">
+                                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=200&h=200&fit=crop&crop=face" alt="Барсик">
+                                        <div class="pet-card__status pet-card__status--available">Доступен</div>
+                                    </div>
+                                    <div class="pet-card__content">
+                                        <h3 class="pet-card__name">Барсик</h3>
+                                        <p class="pet-card__breed">Британская короткошерстная</p>
+                                        <div class="pet-card__info">
+                                            <span class="pet-info-item">3 года</span>
+                                            <span class="pet-info-item">Мужской</span>
+                                        </div>
+                                        <div class="pet-card__actions">
+                                            <button class="btn btn--primary btn--small" onclick="window.location.href='pet-page.html'" style="width: 100%;">О питомце</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pet-card">
+                                    <div class="pet-card__image">
+                                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=200&h=200&fit=crop&crop=face" alt="Рекс">
+                                        <div class="pet-card__status pet-card__status--booked">Занят</div>
+                                    </div>
+                                    <div class="pet-card__content">
+                                        <h3 class="pet-card__name">Рекс</h3>
+                                        <p class="pet-card__breed">Золотистый ретривер</p>
+                                        <div class="pet-card__info">
+                                            <span class="pet-info-item">5 лет</span>
+                                            <span class="pet-info-item">Мужской</span>
+                                        </div>
+                                        <div class="pet-card__actions">
+                                            <button class="btn btn--primary btn--small" onclick="window.location.href='pet-page.html'" style="width: 100%;">О питомце</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cabinet-section" id="bookings" style="display: none;">
+                            <div class="cabinet-section__header">
+                                <h2 class="cabinet-section__title">Мои бронирования</h2>
+                                <div class="booking-filters">
+                                    <button class="filter-btn filter-btn--active">Все</button>
+                                    <button class="filter-btn">Активные</button>
+                                    <button class="filter-btn">Завершенные</button>
+                                    <button class="filter-btn">Отмененные</button>
+                                </div>
+                            </div>
+                            <div class="bookings-list">
+                                <div class="booking-item">
+                                    <div class="booking-item__image">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&crop=face" alt="Анна Петрова">
+                                    </div>
+                                    <div class="booking-item__content">
+                                        <div class="booking-item__header">
+                                            <h3 class="booking-item__title">Передержка Барсика</h3>
+                                            <span class="booking-item__status booking-item__status--confirmed">Подтверждено</span>
+                                        </div>
+                                        <p class="booking-item__sitter">Ситтер: Анна Петрова</p>
+                                        <div class="booking-item__dates">
+                                            <span>15-17 декабря 2024</span>
+                                            <span>3 дня</span>
+                                        </div>
+                                        <div class="booking-item__price">2,400₽</div>
+                                    </div>
+                                    <div class="booking-item__actions">
+                                        <button class="btn btn--outline btn--small">Отменить</button>
+                                        <button class="btn btn--primary btn--small">Связаться</button>
+                                    </div>
+                                </div>
+
+                                <div class="booking-item">
+                                    <div class="booking-item__image">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="Михаил Соколов">
+                                    </div>
+                                    <div class="booking-item__content">
+                                        <div class="booking-item__header">
+                                            <h3 class="booking-item__title">Выгул Рекса</h3>
+                                            <span class="booking-item__status booking-item__status--completed">Завершено</span>
+                                        </div>
+                                        <p class="booking-item__sitter">Ситтер: Михаил Соколов</p>
+                                        <div class="booking-item__dates">
+                                            <span>10 декабря 2024</span>
+                                            <span>2 часа</span>
+                                        </div>
+                                        <div class="booking-item__price">600₽</div>
+                                    </div>
+                                    <div class="booking-item__actions">
+                                        <button class="btn btn--outline btn--small">Оставить отзыв</button>
+                                        <button class="btn btn--primary btn--small">Повторить</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cabinet-section" id="reviews" style="display: none;">
+                            <div class="cabinet-section__header">
+                                <h2 class="cabinet-section__title">Отзывы о ситтерах</h2>
+                            </div>
+                            <div class="reviews-list">
+                                <div class="review-item">
+                                    <div class="review-item__header">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="Михаил">
+                                        <div class="review-item__info">
+                                            <h4>Михаил Соколов</h4>
+                                            <div class="review-item__rating">
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <span class="review-item__date">2 дня назад</span>
+                                    </div>
+                                    <p class="review-item__text">Отличный ситтер! Рекс был в восторге от прогулки. Очень ответственный и заботливый человек.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cabinet-section" id="settings" style="display: none;">
+                            <div class="cabinet-section__header">
+                                <h2 class="cabinet-section__title">Настройки профиля</h2>
+                            </div>
+                            <div class="settings-form">
+                                <div class="form-group">
+                                    <label class="form-label">Имя</label>
+                                    <input type="text" class="form-input" value="Анна" placeholder="Введите имя">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" value="anna@email.com" placeholder="Введите email">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Телефон</label>
+                                    <input type="tel" class="form-input" value="+7 (999) 123-45-67" placeholder="Введите телефон">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Адрес</label>
+                                    <input type="text" class="form-input" value="ул. Примерная, д. 123" placeholder="Введите адрес">
+                                </div>
+                                <button class="btn btn--primary">Сохранить изменения</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">© 2025 «Лапки». Любовь и забота рядом.</div>
+    </footer>
+
+    <script>
+        // Простая навигация по разделам
+        document.querySelectorAll('.cabinet-nav__item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Убираем активный класс у всех элементов
+                document.querySelectorAll('.cabinet-nav__item').forEach(nav => nav.classList.remove('cabinet-nav__item--active'));
+                // Добавляем активный класс к текущему элементу
+                item.classList.add('cabinet-nav__item--active');
+                
+                // Скрываем все разделы
+                document.querySelectorAll('.cabinet-section').forEach(section => {
+                    section.style.display = 'none';
+                });
+                
+                // Показываем нужный раздел
+                const targetId = item.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    targetSection.style.display = 'block';
+                }
+            });
+        });
+    </script>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

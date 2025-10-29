@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Стать ситтером — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .sitter-registration {
+            background: #f9fafb;
+            min-height: 100vh;
+            padding: 40px 0;
+        }
+
+        .registration-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .registration-header {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .registration-header__title {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 12px;
+        }
+
+        .registration-header__subtitle {
+            font-size: 16px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .info-card__title {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 16px;
+        }
+
+        .info-card__section {
+            margin-bottom: 24px;
+        }
+
+        .info-card__section:last-child {
+            margin-bottom: 0;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fef3c7;
+            color: #92400e;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .service-description {
+            background: #f3f4f6;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+
+        .service-description p {
+            color: var(--muted);
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .price-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .price-large {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text);
+        }
+
+        .price-label {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .earnings-highlight {
+            background: linear-gradient(135deg, #24bf84, #0ea56f);
+            color: white;
+            padding: 24px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .earnings-highlight p {
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .earnings-amount {
+            font-size: 42px;
+            font-weight: 800;
+            margin: 12px 0;
+            color: white;
+        }
+
+        .info-text {
+            color: var(--muted);
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        .info-text strong {
+            color: var(--text);
+        }
+
+        .tips-box {
+            background: #e0f2fe;
+            border-left: 4px solid #0284c7;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .tips-box__title {
+            font-weight: 700;
+            color: #0c4a6e;
+            margin-bottom: 12px;
+        }
+
+        .tips-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .tips-list li {
+            color: #0c4a6e;
+            padding-left: 24px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+
+        .tips-list li::before {
+            content: "•";
+            position: absolute;
+            left: 8px;
+            font-weight: 700;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-section {
+            margin-bottom: 32px;
+        }
+
+        .form-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .form-section__title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .form-section__subtitle {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-help {
+            display: block;
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 6px;
+            line-height: 1.5;
+        }
+
+        .form-input,
+        .form-textarea,
+        .form-select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            font-size: 15px;
+            font-family: inherit;
+            transition: all 0.2s;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            border-color: var(--brand);
+            outline: none;
+        }
+
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .input-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .input-addon {
+            font-weight: 600;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        .checkbox-item label {
+            cursor: pointer;
+            color: var(--text);
+        }
+
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .radio-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .radio-item:hover {
+            border-color: var(--brand);
+            background: #f0fdf4;
+        }
+
+        .radio-item input[type="radio"]:checked + label {
+            font-weight: 600;
+        }
+
+        .radio-item input[type="radio"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        .radio-item label {
+            cursor: pointer;
+            color: var(--text);
+            flex: 1;
+        }
+
+        .photo-upload {
+            border: 2px dashed #d1d5db;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .photo-upload:hover {
+            border-color: var(--brand);
+            background: #f0fdf4;
+        }
+
+        .photo-upload__icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 16px;
+            color: var(--brand);
+        }
+
+        .photo-upload__text {
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .photo-upload__hint {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .photo-item {
+            position: relative;
+            aspect-ratio: 1;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #f3f4f6;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-item__remove {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            width: 28px;
+            height: 28px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 16px;
+            margin-top: 32px;
+            justify-content: space-between;
+        }
+
+        .btn--large {
+            padding: 16px 32px;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .address-input-wrapper {
+            display: flex;
+            gap: 12px;
+        }
+
+        .address-input-wrapper .form-input {
+            flex: 1;
+        }
+
+        .help-box {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+
+        .help-box__title {
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .help-box__content {
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .help-box__content ul {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+
+        .help-box__content li {
+            margin-bottom: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .registration-header,
+            .info-card,
+            .form-card {
+                padding: 24px;
+            }
+
+            .registration-header__title {
+                font-size: 24px;
+            }
+
+            .info-card__title {
+                font-size: 20px;
+            }
+
+            .price-large {
+                font-size: 28px;
+            }
+
+            .earnings-amount {
+                font-size: 32px;
+            }
+
+            .form-actions {
+                flex-direction: column;
+            }
+
+            .photo-grid {
+                grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main class="sitter-registration">
+        <div class="registration-container">
+            <!-- Header -->
+            <div class="registration-header">
+                <h1 class="registration-header__title">Станьте ситтером на Лапках</h1>
+                <p class="registration-header__subtitle">Заполните анкету и начните зарабатывать, заботясь о питомцах. После проверки администратором ваша анкета будет опубликована.</p>
+            </div>
+
+            <!-- Мои услуги -->
+            <div class="info-card">
+                <h2 class="info-card__title">Мои услуги</h2>
+                
+                <div class="status-badge">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                    На рассмотрении
+                </div>
+
+                <div class="service-description">
+                    <strong style="color: var(--text); display: block; margin-bottom: 8px;">Передержка</strong>
+                    <p>Вы берете собаку клиента в свой дом на время пока клиент в отъезде, кормите и гуляете с ней, как со своей собакой.</p>
+                </div>
+
+                <p class="info-text">
+                    <strong>Ожидается подключение услуг:</strong> Передержка. Услуги будут подключены после рассмотрения администратором.
+                </p>
+            </div>
+
+            <!-- Стоимость и заработок -->
+            <div class="info-card">
+                <h2 class="info-card__title">Стоимость и заработок</h2>
+                
+                <div class="info-card__section">
+                    <label class="form-label">Стоимость догситтинга (за 1 гостя)</label>
+                    <div class="input-group">
+                        <input type="number" class="form-input" id="pricePerDay" value="1000" style="max-width: 200px;">
+                        <span class="input-addon">рублей в сутки</span>
+                    </div>
+                    <p class="info-text" style="margin-top: 12px; font-size: 14px;">
+                        Вы получаете 80% от итоговой суммы заказа, комиссия Лапки составляет 20%.
+                    </p>
+                </div>
+
+                <div class="earnings-highlight">
+                    <p>Обычно передержка длится около 9 суток, поэтому в среднем за заказ вы будете зарабатывать:</p>
+                    <div class="earnings-amount">7200 ₽</div>
+                </div>
+
+                <div class="info-card__section" style="margin-top: 24px;">
+                    <label class="form-label">Максимальное количество собак, которое вы можете взять за раз</label>
+                    <input type="number" class="form-input" value="1" min="1" max="10" style="max-width: 200px;">
+                    <p class="form-help">Компания на передержке должна быть заранее согласована с владельцами каждого животного</p>
+                </div>
+
+                <div class="tips-box">
+                    <div class="tips-box__title">Не знаете какую цену поставить?</div>
+                    <p style="color: #0c4a6e; line-height: 1.6; margin-bottom: 12px;">
+                        Привлекательность вашей анкеты для клиентов складывается из цены, опыта ухода за собаками, условий содержания животных, удобства расположения, доверия и наличия отзывов, и общим впечатлением о вас.
+                    </p>
+                    <p style="color: #0c4a6e; line-height: 1.6; margin-bottom: 8px;">
+                        <strong>Средние цены около 420 руб в сутки (около 590 руб для Москвы).</strong> Цены ситтеров индивидуальны и зависят от условий, опыта и принимаемого размера собак. Клиент принимает решение, сопоставляя ваши условия и стоимость с другими вариантами в вашем городе.
+                    </p>
+                    <p style="color: #0c4a6e; line-height: 1.6;">
+                        Корм оплачивается отдельно или привозится хозяином. Вы можете поменять цену в любой момент.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Форма деталей объявления -->
+            <form class="form-card" id="sitterRegistrationForm">
+                <div class="form-section">
+                    <h2 class="form-section__title">Детали объявления</h2>
+                    <p class="form-section__subtitle">Решиться оставить собаку с незнакомым человеком сложно. Подробная анкета — доверие клиентов!</p>
+                </div>
+
+                <!-- Заголовок -->
+                <div class="form-group">
+                    <label for="adTitle" class="form-label">Заголовок</label>
+                    <input 
+                        type="text" 
+                        id="adTitle" 
+                        class="form-input" 
+                        placeholder='Например: "Позабочусь о вашем любимце!"'
+                        maxlength="75"
+                        required>
+                    <span class="form-help">Заголовок до 75 символов</span>
+                </div>
+
+                <!-- Текст "Обо мне" -->
+                <div class="form-group">
+                    <label for="aboutMe" class="form-label">Текст "Обо мне"</label>
+                    <textarea 
+                        id="aboutMe" 
+                        class="form-textarea" 
+                        placeholder="Расскажите о себе и вашем опыте ухода за животными. Минимум один абзац."
+                        required></textarea>
+                    
+                    <div class="help-box">
+                        <div class="help-box__title">Не знаете, что стоит написать?</div>
+                        <div class="help-box__content">
+                            <ul>
+                                <li>Расскажите о вашем опыте ухода за собаками</li>
+                                <li>Занимались ли вы выгулом или передержкой ранее?</li>
+                                <li>Почему вы любите собак?</li>
+                            </ul>
+                            <strong style="display: block; margin-top: 8px;">Если вы занимаетесь передержкой:</strong>
+                            <ul>
+                                <li>Сможете ли вы посылать фото и видео собаки на передержке?</li>
+                                <li>Есть ли у вас рядом отличные места для прогулок на передержке?</li>
+                                <li>Будет ли кто-то постоянно находиться дома с собакой?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Адрес -->
+                <div class="form-group">
+                    <label for="address" class="form-label">Адрес передержки</label>
+                    <div class="address-input-wrapper">
+                        <input 
+                            type="text" 
+                            id="address" 
+                            class="form-input" 
+                            placeholder="Укажите ваш адрес"
+                            required>
+                        <button type="button" class="btn btn--outline">На карте</button>
+                    </div>
+                    <span class="form-help">Ваш точный адрес будет скрыт на сайте. Клиенты увидят только ваш район или случайно смещенную точку на карте.</span>
+                </div>
+
+                <!-- Фотографии -->
+                <div class="form-group">
+                    <label class="form-label">Добавьте фотографии</label>
+                    <p class="form-help" style="margin-bottom: 16px;">
+                        Клиенты выбирают ситтера по фотографиям. Чем привлекательнее фото, тем выше вероятность заказа. Уделите фотографиям максимум внимания.
+                    </p>
+                    
+                    <div class="photo-upload" onclick="document.getElementById('photoInput').click()">
+                        <svg class="photo-upload__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                        <div class="photo-upload__text">Нажмите для загрузки фотографий</div>
+                        <div class="photo-upload__hint">От 3 до 20 фотографий. Фото должны быть четкими и с хорошим освещением.</div>
+                    </div>
+                    <input type="file" id="photoInput" accept="image/*" multiple style="display: none;">
+                    
+                    <div class="photo-grid" id="photoGrid" style="display: none;">
+                        <!-- Фото будут добавлены через JS -->
+                    </div>
+
+                    <div class="help-box">
+                        <div class="help-box__title">Какие фото нужны:</div>
+                        <div class="help-box__content">
+                            <ul>
+                                <li><strong>Ваши фотографии.</strong> Добавьте фото, где хорошо видно ваше приветливое лицо. Клиенты ценят искренность и позитив.</li>
+                                <li><strong>Фото с питомцами.</strong> На прогулке, в играх или просто в любимом лежаке.</li>
+                                <li><strong>Если занимаетесь передержкой,</strong> добавьте хотя бы одно фото вашей квартиры. Покажите, где животные смогут отдыхать или играть. Интерьер должен выглядеть безопасным, убранным и уютным!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Параметры услуг -->
+                <div class="form-section">
+                    <h2 class="form-section__title">Параметры услуг</h2>
+                    <p class="form-section__subtitle">Укажите подробную информацию о ваших условиях содержания животных</p>
+                </div>
+
+                <!-- Тип жилья -->
+                <div class="form-group">
+                    <label class="form-label">Тип жилья</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" name="housingType" value="apartment" id="apartment" checked>
+                            <label for="apartment">Квартира</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" name="housingType" value="house" id="house">
+                            <label for="house">Дом</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дети -->
+                <div class="form-group">
+                    <label class="form-label">Есть ли в доме дети до 10 лет?</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" name="hasChildren" value="yes" id="childrenYes">
+                            <label for="childrenYes">Да</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" name="hasChildren" value="no" id="childrenNo" checked>
+                            <label for="childrenNo">Нет</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Постоянный присмотр -->
+                <div class="form-group">
+                    <label class="form-label">Будет ли собака находиться под присмотром постоянно на передержке?</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" name="constantSupervision" value="yes" id="supervisionYes">
+                            <label for="supervisionYes">Да, постоянный присмотр</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" name="constantSupervision" value="no" id="supervisionNo" checked>
+                            <label for="supervisionNo">Нет, могу отлучаться</label>
+                        </div>
+                    </div>
+                    <span class="form-help">Как правило собаки могут оставаться дома одни в рабочее время, но некоторым клиентам важен постоянный присмотр. Отметьте «Да», если вы не отлучаетесь из дома на длительный срок, например, на работу или учебу.</span>
+                </div>
+
+                <!-- Размер собак -->
+                <div class="form-group">
+                    <label class="form-label">Собак какого размера вы берете на передержку?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogSize" value="small" id="sizeSmall">
+                            <label for="sizeSmall">Маленькие (до 10 кг)</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogSize" value="medium" id="sizeMedium">
+                            <label for="sizeMedium">Средние (10-25 кг)</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogSize" value="large" id="sizeLarge">
+                            <label for="sizeLarge">Крупные (25-45 кг)</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogSize" value="giant" id="sizeGiant">
+                            <label for="sizeGiant">Гигантские (более 45 кг)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Возраст собак -->
+                <div class="form-group">
+                    <label class="form-label">Собак какого возраста вы берете на передержку?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogAge" value="puppy" id="agePuppy">
+                            <label for="agePuppy">Щенки (до 1 года)</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogAge" value="young" id="ageYoung">
+                            <label for="ageYoung">Молодые (1-7 лет)</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="dogAge" value="senior" id="ageSenior">
+                            <label for="ageSenior">Пожилые (более 7 лет)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Другие животные -->
+                <div class="form-group">
+                    <label class="form-label">Есть ли какие-нибудь животные у вас в доме кроме собак?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="otherPets" value="none" id="petsNone">
+                            <label for="petsNone">Нет других животных</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="otherPets" value="cats" id="petsCats">
+                            <label for="petsCats">Кошки</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="otherPets" value="dogs" id="petsDogs">
+                            <label for="petsDogs">Собаки</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="otherPets" value="other" id="petsOther">
+                            <label for="petsOther">Другие животные</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кошки -->
+                <div class="form-group">
+                    <label class="form-label">Можете ли вы брать кошек на передержку?</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" name="acceptCats" value="yes" id="catsYes">
+                            <label for="catsYes">Да</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" name="acceptCats" value="no" id="catsNo" checked>
+                            <label for="catsNo">Нет</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Нежелательные породы -->
+                <div class="form-group">
+                    <label for="excludedBreeds" class="form-label">Породы, которые вы не можете брать</label>
+                    <input 
+                        type="text" 
+                        id="excludedBreeds" 
+                        class="form-input" 
+                        placeholder="Введите породы через запятую...">
+                    <span class="form-help">Например: питбуль, ротвейлер, доберман</span>
+                </div>
+
+                <!-- Кнопки действий -->
+                <div class="form-actions">
+                    <a href="main.html" class="btn btn--outline btn--large">Отменить</a>
+                    <button type="submit" class="btn btn--primary btn--large">
+                        <span>Продолжить к проверке документов</span>
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 8px;">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+
+    <script>
+        // Photo upload handling
+        const photoInput = document.getElementById('photoInput');
+        const photoGrid = document.getElementById('photoGrid');
+        let uploadedPhotos = [];
+
+        photoInput.addEventListener('change', function(e) {
+            const files = Array.from(e.target.files);
+            
+            if (uploadedPhotos.length + files.length > 20) {
+                alert('Можно загрузить максимум 20 фотографий');
+                return;
+            }
+
+            files.forEach(file => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        uploadedPhotos.push(e.target.result);
+                        renderPhotos();
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        });
+
+        function renderPhotos() {
+            if (uploadedPhotos.length === 0) {
+                photoGrid.style.display = 'none';
+                return;
+            }
+
+            photoGrid.style.display = 'grid';
+            photoGrid.innerHTML = uploadedPhotos.map((photo, index) => `
+                <div class="photo-item">
+                    <img src="${photo}" alt="Фото ${index + 1}">
+                    <button class="photo-item__remove" onclick="removePhoto(${index})" type="button">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"/>
+                            <line x1="6" y1="6" x2="18" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function removePhoto(index) {
+            uploadedPhotos.splice(index, 1);
+            renderPhotos();
+        }
+
+        // Price calculation
+        const priceInput = document.getElementById('pricePerDay');
+        priceInput.addEventListener('input', function() {
+            const pricePerDay = parseFloat(this.value) || 0;
+            const days = 9;
+            const commission = 0.8; // 80% для ситтера
+            const earnings = Math.round(pricePerDay * days * commission);
+            
+            document.querySelector('.earnings-amount').textContent = earnings.toLocaleString('ru-RU') + ' ₽';
+        });
+
+        // Form submission
+        const form = document.getElementById('sitterRegistrationForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Validation
+            if (uploadedPhotos.length < 3) {
+                alert('Пожалуйста, загрузите минимум 3 фотографии');
+                return;
+            }
+
+            if (uploadedPhotos.length > 20) {
+                alert('Максимум 20 фотографий');
+                return;
+            }
+
+            // Check if at least one dog size is selected
+            const dogSizes = document.querySelectorAll('input[name="dogSize"]:checked');
+            if (dogSizes.length === 0) {
+                alert('Пожалуйста, выберите хотя бы один размер собак');
+                return;
+            }
+
+            // Check if at least one dog age is selected
+            const dogAges = document.querySelectorAll('input[name="dogAge"]:checked');
+            if (dogAges.length === 0) {
+                alert('Пожалуйста, выберите хотя бы один возраст собак');
+                return;
+            }
+
+            // If validation passes, show success message and redirect
+            alert('Форма успешно заполнена! Следующий этап: проверка документов (паспорт). После проверки администратором ваша анкета будет опубликована.');
+            
+            // Here you would normally send data to server
+            console.log('Form data:', new FormData(form));
+            console.log('Photos:', uploadedPhotos);
+            
+            // Redirect to next step (passport verification page)
+            // window.location.href = 'sitter-passport-verification.html';
+        });
+
+        // Handle "none" checkbox exclusivity
+        const noneCheckbox = document.getElementById('petsNone');
+        const otherPetCheckboxes = document.querySelectorAll('input[name="otherPets"]:not(#petsNone)');
+
+        noneCheckbox.addEventListener('change', function() {
+            if (this.checked) {
+                otherPetCheckboxes.forEach(cb => cb.checked = false);
+            }
+        });
+
+        otherPetCheckboxes.forEach(cb => {
+            cb.addEventListener('change', function() {
+                if (this.checked) {
+                    noneCheckbox.checked = false;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
+

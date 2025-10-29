@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Панель ситтера — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="dashboard-hero">
+            <div class="container">
+                <div class="dashboard-hero__content">
+                    <div class="dashboard-hero__info">
+                        <h1 class="dashboard-hero__title">Панель ситтера</h1>
+                        <p class="dashboard-hero__subtitle">Управляйте своими услугами и бронированиями</p>
+                    </div>
+                    <div class="dashboard-hero__stats">
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">5</span>
+                                <span class="stat-card__label">Активных бронирований</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">4.9</span>
+                                <span class="stat-card__label">Средний рейтинг</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">24,500₽</span>
+                                <span class="stat-card__label">Заработано в этом месяце</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-content">
+            <div class="container">
+                <div class="dashboard-layout">
+                    <div class="dashboard-sidebar">
+                        <nav class="dashboard-nav">
+                            <a href="#bookings" class="dashboard-nav__item dashboard-nav__item--active">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                                <span>Бронирования</span>
+                            </a>
+                            <a href="#schedule" class="dashboard-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                                <span>Расписание</span>
+                            </a>
+                            <a href="#earnings" class="dashboard-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                </svg>
+                                <span>Заработок</span>
+                            </a>
+                            <a href="#reviews" class="dashboard-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>Отзывы</span>
+                            </a>
+                            <a href="#settings" class="dashboard-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                                </svg>
+                                <span>Настройки</span>
+                            </a>
+                        </nav>
+                    </div>
+
+                    <div class="dashboard-main">
+                        <div class="dashboard-section" id="bookings">
+                            <div class="dashboard-section__header">
+                                <h2 class="dashboard-section__title">Мои бронирования</h2>
+                                <div class="booking-filters">
+                                    <button class="filter-btn filter-btn--active">Все</button>
+                                    <button class="filter-btn">Новые</button>
+                                    <button class="filter-btn">Подтвержденные</button>
+                                    <button class="filter-btn">Завершенные</button>
+                                </div>
+                            </div>
+                            <div class="bookings-list">
+                                <div class="booking-item">
+                                    <div class="booking-item__image">
+                                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=60&h=60&fit=crop&crop=face" alt="Барсик">
+                                    </div>
+                                    <div class="booking-item__content">
+                                        <div class="booking-item__header">
+                                            <h3 class="booking-item__title">Передержка Барсика</h3>
+                                            <span class="booking-item__status booking-item__status--confirmed">Подтверждено</span>
+                                        </div>
+                                        <p class="booking-item__owner">Владелец: Михаил</p>
+                                        <div class="booking-item__dates">
+                                            <span>15-17 декабря 2024</span>
+                                            <span>3 дня</span>
+                                        </div>
+                                        <div class="booking-item__price">2,400₽</div>
+                                    </div>
+                                    <div class="booking-item__actions">
+                                        <button class="btn btn--outline btn--small">Отменить</button>
+                                        <button class="btn btn--primary btn--small">Связаться</button>
+                                    </div>
+                                </div>
+
+                                <div class="booking-item">
+                                    <div class="booking-item__image">
+                                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=60&h=60&fit=crop&crop=face" alt="Рекс">
+                                    </div>
+                                    <div class="booking-item__content">
+                                        <div class="booking-item__header">
+                                            <h3 class="booking-item__title">Выгул Рекса</h3>
+                                            <span class="booking-item__status booking-item__status--pending">Ожидает подтверждения</span>
+                                        </div>
+                                        <p class="booking-item__owner">Владелец: Елена</p>
+                                        <div class="booking-item__dates">
+                                            <span>20 декабря 2024</span>
+                                            <span>2 часа</span>
+                                        </div>
+                                        <div class="booking-item__price">600₽</div>
+                                    </div>
+                                    <div class="booking-item__actions">
+                                        <button class="btn btn--success btn--small">Принять</button>
+                                        <button class="btn btn--outline btn--small">Отклонить</button>
+                                    </div>
+                                </div>
+
+                                <div class="booking-item">
+                                    <div class="booking-item__image">
+                                        <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=60&h=60&fit=crop&crop=face" alt="Мурка">
+                                    </div>
+                                    <div class="booking-item__content">
+                                        <div class="booking-item__header">
+                                            <h3 class="booking-item__title">Груминг Мурки</h3>
+                                            <span class="booking-item__status booking-item__status--completed">Завершено</span>
+                                        </div>
+                                        <p class="booking-item__owner">Владелец: Ольга</p>
+                                        <div class="booking-item__dates">
+                                            <span>10 декабря 2024</span>
+                                            <span>3 часа</span>
+                                        </div>
+                                        <div class="booking-item__price">1,500₽</div>
+                                    </div>
+                                    <div class="booking-item__actions">
+                                        <button class="btn btn--outline btn--small">Оставить отзыв</button>
+                                        <button class="btn btn--primary btn--small">Повторить</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section" id="schedule" style="display: none;">
+                            <div class="dashboard-section__header">
+                                <h2 class="dashboard-section__title">Расписание</h2>
+                                <button class="btn btn--primary">Добавить слот</button>
+                            </div>
+                            <div class="schedule-calendar">
+                                <div class="calendar-header">
+                                    <button class="calendar-nav">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M15 18l-6-6 6-6"/>
+                                        </svg>
+                                    </button>
+                                    <h3>Декабрь 2024</h3>
+                                    <button class="calendar-nav">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M9 18l6-6-6-6"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="calendar-grid">
+                                    <div class="calendar-day calendar-day--available">
+                                        <span class="day-number">1</span>
+                                        <div class="day-slots">
+                                            <span class="slot">10:00</span>
+                                            <span class="slot">14:00</span>
+                                        </div>
+                                    </div>
+                                    <div class="calendar-day calendar-day--booked">
+                                        <span class="day-number">2</span>
+                                        <div class="day-slots">
+                                            <span class="slot slot--booked">09:00</span>
+                                        </div>
+                                    </div>
+                                    <div class="calendar-day calendar-day--available">
+                                        <span class="day-number">3</span>
+                                        <div class="day-slots">
+                                            <span class="slot">11:00</span>
+                                        </div>
+                                    </div>
+                                    <div class="calendar-day calendar-day--unavailable">
+                                        <span class="day-number">4</span>
+                                    </div>
+                                    <div class="calendar-day calendar-day--available">
+                                        <span class="day-number">5</span>
+                                        <div class="day-slots">
+                                            <span class="slot">10:00</span>
+                                            <span class="slot">15:00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section" id="earnings" style="display: none;">
+                            <div class="dashboard-section__header">
+                                <h2 class="dashboard-section__title">Заработок</h2>
+                                <div class="earnings-period">
+                                    <button class="period-btn period-btn--active">Этот месяц</button>
+                                    <button class="period-btn">Прошлый месяц</button>
+                                    <button class="period-btn">Этот год</button>
+                                </div>
+                            </div>
+                            <div class="earnings-stats">
+                                <div class="earnings-card">
+                                    <h3>Общий доход</h3>
+                                    <span class="earnings-amount">24,500₽</span>
+                                </div>
+                                <div class="earnings-card">
+                                    <h3>Количество услуг</h3>
+                                    <span class="earnings-amount">15</span>
+                                </div>
+                                <div class="earnings-card">
+                                    <h3>Средний чек</h3>
+                                    <span class="earnings-amount">1,633₽</span>
+                                </div>
+                            </div>
+                            <div class="earnings-chart">
+                                <h3>График доходов</h3>
+                                <div class="chart-placeholder">
+                                    <p>График доходов по дням</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section" id="reviews" style="display: none;">
+                            <div class="dashboard-section__header">
+                                <h2 class="dashboard-section__title">Отзывы о моих услугах</h2>
+                            </div>
+                            <div class="reviews-list">
+                                <div class="review-item">
+                                    <div class="review-item__header">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="Михаил">
+                                        <div class="review-item__info">
+                                            <h4>Михаил</h4>
+                                            <div class="review-item__rating">
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <span class="review-item__date">2 дня назад</span>
+                                    </div>
+                                    <p class="review-item__text">Отличный ситтер! Моя собака была в восторге от прогулок и игр. Очень ответственная и заботливая. Рекомендую!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section" id="settings" style="display: none;">
+                            <div class="dashboard-section__header">
+                                <h2 class="dashboard-section__title">Настройки профиля</h2>
+                            </div>
+                            <div class="settings-form">
+                                <div class="form-group">
+                                    <label class="form-label">Имя</label>
+                                    <input type="text" class="form-input" value="Анна Петрова" placeholder="Введите имя">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" value="anna@email.com" placeholder="Введите email">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Телефон</label>
+                                    <input type="tel" class="form-input" value="+7 (999) 123-45-67" placeholder="Введите телефон">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Адрес</label>
+                                    <input type="text" class="form-input" value="ул. Примерная, д. 123" placeholder="Введите адрес">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">О себе</label>
+                                    <textarea class="form-textarea" placeholder="Расскажите о своем опыте" rows="4">Опытный ситтер с 5-летним стажем. Специализируюсь на крупных породах собак и кошках всех возрастов.</textarea>
+                                </div>
+                                <button class="btn btn--primary">Сохранить изменения</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+
+    <script>
+        // Простая навигация по разделам
+        document.querySelectorAll('.dashboard-nav__item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Убираем активный класс у всех элементов
+                document.querySelectorAll('.dashboard-nav__item').forEach(nav => nav.classList.remove('dashboard-nav__item--active'));
+                // Добавляем активный класс к текущему элементу
+                item.classList.add('dashboard-nav__item--active');
+                
+                // Скрываем все разделы
+                document.querySelectorAll('.dashboard-section').forEach(section => {
+                    section.style.display = 'none';
+                });
+                
+                // Показываем нужный раздел
+                const targetId = item.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    targetSection.style.display = 'block';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

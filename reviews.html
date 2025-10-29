@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Отзывы и рейтинги — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="reviews-hero">
+            <div class="container">
+                <div class="reviews-hero__content">
+                    <h1 class="reviews-hero__title">Отзывы и рейтинги</h1>
+                    <p class="reviews-hero__subtitle">Честные отзывы от владельцев питомцев о наших ситтерах</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <div class="stat-card__content">
+                            <span class="stat-card__value">4.8</span>
+                            <span class="stat-card__label">Средний рейтинг</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="stat-card__content">
+                            <span class="stat-card__value">1,247</span>
+                            <span class="stat-card__label">Отзывов</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/>
+                            </svg>
+                        </div>
+                        <div class="stat-card__content">
+                            <span class="stat-card__value">98%</span>
+                            <span class="stat-card__label">Довольных клиентов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews-content">
+            <div class="container">
+                <div class="reviews-layout">
+                    <div class="reviews-filters">
+                        <div class="filter-group">
+                            <label class="filter-label">Сортировка</label>
+                            <select class="filter-select">
+                                <option value="newest">Сначала новые</option>
+                                <option value="oldest">Сначала старые</option>
+                                <option value="rating-high">Высокий рейтинг</option>
+                                <option value="rating-low">Низкий рейтинг</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Рейтинг</label>
+                            <div class="rating-filters">
+                                <button class="rating-filter rating-filter--active">Все</button>
+                                <button class="rating-filter">5★</button>
+                                <button class="rating-filter">4★</button>
+                                <button class="rating-filter">3★</button>
+                                <button class="rating-filter">2★</button>
+                                <button class="rating-filter">1★</button>
+                            </div>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Ситтер</label>
+                            <select class="filter-select">
+                                <option value="all">Все ситтеры</option>
+                                <option value="anna">Анна Петрова</option>
+                                <option value="mikhail">Михаил Соколов</option>
+                                <option value="elena">Елена Волкова</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="reviews-list">
+                        <div class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__author">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="Михаил">
+                                    <div class="review-card__author-info">
+                                        <h4>Михаил</h4>
+                                        <span class="review-card__date">2 дня назад</span>
+                                    </div>
+                                </div>
+                                <div class="review-card__rating">
+                                    <div class="stars">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="rating-value">5.0</span>
+                                </div>
+                            </div>
+                            <div class="review-card__content">
+                                <h3 class="review-card__title">Отличный ситтер!</h3>
+                                <p class="review-card__text">Анна — замечательный ситтер! Моя собака была в восторге от прогулок и игр. Очень ответственная и заботливая. Рекомендую всем!</p>
+                                <div class="review-card__sitter">
+                                    <span class="sitter-label">Ситтер:</span>
+                                    <a href="sitter-profile.html" class="sitter-link">Анна Петрова</a>
+                                </div>
+                                <div class="review-card__service">
+                                    <span class="service-label">Услуга:</span>
+                                    <span class="service-name">Передержка</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__author">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face" alt="Елена">
+                                    <div class="review-card__author-info">
+                                        <h4>Елена</h4>
+                                        <span class="review-card__date">1 неделю назад</span>
+                                    </div>
+                                </div>
+                                <div class="review-card__rating">
+                                    <div class="stars">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="rating-value">5.0</span>
+                                </div>
+                            </div>
+                            <div class="review-card__content">
+                                <h3 class="review-card__title">Профессиональный подход</h3>
+                                <p class="review-card__text">Оставила кота на неделю. Анна каждый день присылала фото и видео, рассказывала как дела. Кот был доволен, а я спокойна. Спасибо!</p>
+                                <div class="review-card__sitter">
+                                    <span class="sitter-label">Ситтер:</span>
+                                    <a href="sitter-profile.html" class="sitter-link">Анна Петрова</a>
+                                </div>
+                                <div class="review-card__service">
+                                    <span class="service-label">Услуга:</span>
+                                    <span class="service-name">Передержка</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__author">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop&crop=face" alt="Дмитрий">
+                                    <div class="review-card__author-info">
+                                        <h4>Дмитрий</h4>
+                                        <span class="review-card__date">2 недели назад</span>
+                                    </div>
+                                </div>
+                                <div class="review-card__rating">
+                                    <div class="stars">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="rating-value">4.0</span>
+                                </div>
+                            </div>
+                            <div class="review-card__content">
+                                <h3 class="review-card__title">Хороший сервис</h3>
+                                <p class="review-card__text">Михаил отлично справился с выгулом моей собаки. Пунктуальный, ответственный. Единственное — немного дорого, но качество оправдывает цену.</p>
+                                <div class="review-card__sitter">
+                                    <span class="sitter-label">Ситтер:</span>
+                                    <a href="sitter-profile.html" class="sitter-link">Михаил Соколов</a>
+                                </div>
+                                <div class="review-card__service">
+                                    <span class="service-label">Услуга:</span>
+                                    <span class="service-name">Выгул</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__author">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop&crop=face" alt="Ольга">
+                                    <div class="review-card__author-info">
+                                        <h4>Ольга</h4>
+                                        <span class="review-card__date">3 недели назад</span>
+                                    </div>
+                                </div>
+                                <div class="review-card__rating">
+                                    <div class="stars">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="rating-value">5.0</span>
+                                </div>
+                            </div>
+                            <div class="review-card__content">
+                                <h3 class="review-card__title">Великолепный груминг</h3>
+                                <p class="review-card__text">Елена сделала моей кошке отличный груминг. Профессионально, аккуратно, кошка выглядит просто потрясающе! Обязательно обращусь еще раз.</p>
+                                <div class="review-card__sitter">
+                                    <span class="sitter-label">Ситтер:</span>
+                                    <a href="sitter-profile.html" class="sitter-link">Елена Волкова</a>
+                                </div>
+                                <div class="review-card__service">
+                                    <span class="service-label">Услуга:</span>
+                                    <span class="service-name">Груминг</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__author">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop&crop=face" alt="Алексей">
+                                    <div class="review-card__author-info">
+                                        <h4>Алексей</h4>
+                                        <span class="review-card__date">1 месяц назад</span>
+                                    </div>
+                                </div>
+                                <div class="review-card__rating">
+                                    <div class="stars">
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="rating-value">5.0</span>
+                                </div>
+                            </div>
+                            <div class="review-card__content">
+                                <h3 class="review-card__title">Дрессировка прошла отлично</h3>
+                                <p class="review-card__text">Алексей помог с дрессировкой моей собаки. За несколько занятий питомец стал намного послушнее. Очень рекомендую!</p>
+                                <div class="review-card__sitter">
+                                    <span class="sitter-label">Ситтер:</span>
+                                    <a href="sitter-profile.html" class="sitter-link">Алексей Новиков</a>
+                                </div>
+                                <div class="review-card__service">
+                                    <span class="service-label">Услуга:</span>
+                                    <span class="service-name">Дрессировка</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reviews-pagination">
+                        <button class="pagination-btn pagination-btn--prev" disabled>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M15 18l-6-6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="pagination-numbers">
+                            <button class="pagination-number pagination-number--active">1</button>
+                            <button class="pagination-number">2</button>
+                            <button class="pagination-number">3</button>
+                            <span class="pagination-dots">...</span>
+                            <button class="pagination-number">25</button>
+                        </div>
+                        <button class="pagination-btn pagination-btn--next">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18l6-6-6-6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

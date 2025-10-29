@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог ситтеров — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="catalog-hero">
+            <div class="container">
+                <div class="catalog-hero__content">
+                    <h1 class="catalog-hero__title">Найдите идеального ситтера</h1>
+                    <p class="catalog-hero__subtitle">Проверенные специалисты с опытом ухода за животными</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-filters">
+            <div class="container">
+                <div class="filters">
+                    <div class="filters__group">
+                        <label class="filter-label">Тип животных</label>
+                        <div class="filter-chips">
+                            <button class="chip chip--active">Все</button>
+                            <button class="chip">Собаки</button>
+                            <button class="chip">Кошки</button>
+                            <button class="chip">Экзотика</button>
+                        </div>
+                    </div>
+                    <div class="filters__group">
+                        <label class="filter-label">Район</label>
+                        <div class="filter-chips">
+                            <button class="chip chip--active">Все районы</button>
+                            <button class="chip">Вахитовский</button>
+                            <button class="chip">Советский</button>
+                            <button class="chip">Приволжский</button>
+                            <button class="chip">Авиастроительный</button>
+                            <button class="chip">Ново-Савиновский</button>
+                        </div>
+                    </div>
+                    <div class="filters__group">
+                        <label class="filter-label">Услуги</label>
+                        <div class="filter-chips">
+                            <button class="chip">Передержка</button>
+                            <button class="chip">Выгул</button>
+                            <button class="chip">Груминг</button>
+                            <button class="chip">Ветеринар</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-content">
+            <div class="container">
+                <div class="catalog-grid">
+                    <div class="sitter-card">
+                        <div class="sitter-card__image">
+                            <img src="assets/images/catalog/catalog_1.jpg" alt="Анна Петрова">
+                            <div class="sitter-card__badge">Топ ситтер</div>
+                            <div class="sitter-card__rating">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <div class="sitter-card__content">
+                            <h3 class="sitter-card__name">Анна Петрова</h3>
+                            <p class="sitter-card__location">Центр • 2 км от вас</p>
+                            <div class="sitter-card__specialties">
+                                <span class="specialty">Собаки</span>
+                                <span class="specialty">Кошки</span>
+                            </div>
+                            <p class="sitter-card__description">Опытный ситтер с 5-летним стажем. Специализируюсь на крупных породах собак и кошках всех возрастов.</p>
+                            <div class="sitter-card__stats">
+                                <div class="stat">
+                                    <span class="stat__value">127</span>
+                                    <span class="stat__label">питомцев</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">98%</span>
+                                    <span class="stat__label">довольных</span>
+                                </div>
+                            </div>
+                            <div class="sitter-card__price">
+                                <span class="price">от 800₽/день</span>
+                            </div>
+                            <button class="btn btn--primary" onclick="window.location.href='booking.html'">Выбрать</button>
+                        </div>
+                    </div>
+
+                    <div class="sitter-card">
+                        <div class="sitter-card__image">
+                            <img src="assets/images/catalog/catalog_2.jpg" alt="Михаил Соколов">
+                            <div class="sitter-card__rating">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <div class="sitter-card__content">
+                            <h3 class="sitter-card__name">Михаил Соколов</h3>
+                            <p class="sitter-card__location">Север • 5 км от вас</p>
+                            <div class="sitter-card__specialties">
+                                <span class="specialty">Экзотика</span>
+                                <span class="specialty">Птицы</span>
+                            </div>
+                            <p class="sitter-card__description">Ветеринар с опытом работы с экзотическими животными. Обеспечу профессиональный уход за вашими питомцами.</p>
+                            <div class="sitter-card__stats">
+                                <div class="stat">
+                                    <span class="stat__value">89</span>
+                                    <span class="stat__label">питомцев</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">100%</span>
+                                    <span class="stat__label">довольных</span>
+                                </div>
+                            </div>
+                            <div class="sitter-card__price">
+                                <span class="price">от 1200₽/день</span>
+                            </div>
+                            <button class="btn btn--primary" onclick="window.location.href='booking.html'">Выбрать</button>
+                        </div>
+                    </div>
+
+                    <div class="sitter-card">
+                        <div class="sitter-card__image">
+                            <img src="assets/images/catalog/catalog_3.jpg" alt="Елена Волкова">
+                            <div class="sitter-card__rating">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <div class="sitter-card__content">
+                            <h3 class="sitter-card__name">Елена Волкова</h3>
+                            <p class="sitter-card__location">Юг • 3 км от вас</p>
+                            <div class="sitter-card__specialties">
+                                <span class="specialty">Кошки</span>
+                                <span class="specialty">Щенки</span>
+                            </div>
+                            <p class="sitter-card__description">Специалист по кошкам и щенкам. Домашняя атмосфера, индивидуальный подход к каждому питомцу.</p>
+                            <div class="sitter-card__stats">
+                                <div class="stat">
+                                    <span class="stat__value">156</span>
+                                    <span class="stat__label">питомцев</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">97%</span>
+                                    <span class="stat__label">довольных</span>
+                                </div>
+                            </div>
+                            <div class="sitter-card__price">
+                                <span class="price">от 600₽/день</span>
+                            </div>
+                            <button class="btn btn--primary" onclick="window.location.href='booking.html'">Выбрать</button>
+                        </div>
+                    </div>
+
+                    <div class="sitter-card">
+                        <div class="sitter-card__image">
+                            <img src="assets/images/catalog/catalog_4.jpg" alt="Дмитрий Козлов">
+                            <div class="sitter-card__rating">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        <div class="sitter-card__content">
+                            <h3 class="sitter-card__name">Дмитрий Козлов</h3>
+                            <p class="sitter-card__location">Восток • 7 км от вас</p>
+                            <div class="sitter-card__specialties">
+                                <span class="specialty">Собаки</span>
+                                <span class="specialty">Выгул</span>
+                            </div>
+                            <p class="sitter-card__description">Активный ситтер с большим опытом выгула собак. Длительные прогулки и физические нагрузки.</p>
+                            <div class="sitter-card__stats">
+                                <div class="stat">
+                                    <span class="stat__value">203</span>
+                                    <span class="stat__label">питомцев</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">95%</span>
+                                    <span class="stat__label">довольных</span>
+                                </div>
+                            </div>
+                            <div class="sitter-card__price">
+                                <span class="price">от 500₽/день</span>
+                            </div>
+                            <button class="btn btn--primary" onclick="window.location.href='booking.html'">Выбрать</button>
+                        </div>
+                    </div>
+
+                    <div class="sitter-card">
+                        <div class="sitter-card__image">
+                            <img src="assets/images/catalog/catalog_5.jpg" alt="Ольга Морозова">
+                            <div class="sitter-card__rating">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <div class="sitter-card__content">
+                            <h3 class="sitter-card__name">Ольга Морозова</h3>
+                            <p class="sitter-card__location">Запад • 4 км от вас</p>
+                            <div class="sitter-card__specialties">
+                                <span class="specialty">Груминг</span>
+                                <span class="specialty">Кошки</span>
+                            </div>
+                            <p class="sitter-card__description">Профессиональный грумер с ветеринарным образованием. Полный спектр услуг по уходу за шерстью.</p>
+                            <div class="sitter-card__stats">
+                                <div class="stat">
+                                    <span class="stat__value">178</span>
+                                    <span class="stat__label">питомцев</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">99%</span>
+                                    <span class="stat__label">довольных</span>
+                                </div>
+                            </div>
+                            <div class="sitter-card__price">
+                                <span class="price">от 1000₽/день</span>
+                            </div>
+                            <button class="btn btn--primary" onclick="window.location.href='booking.html'">Выбрать</button>
+                        </div>
+                    </div>
+
+                    <div class="sitter-card">
+                        <div class="sitter-card__image">
+                            <img src="assets/images/catalog/catalog_6.jpg" alt="Алексей Новиков">
+                            <div class="sitter-card__rating">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                        <div class="sitter-card__content">
+                            <h3 class="sitter-card__name">Алексей Новиков</h3>
+                            <p class="sitter-card__location">Центр • 1 км от вас</p>
+                            <div class="sitter-card__specialties">
+                                <span class="specialty">Собаки</span>
+                                <span class="specialty">Дрессировка</span>
+                            </div>
+                            <p class="sitter-card__description">Кинолог с опытом дрессировки. Работаю с собаками всех пород и возрастов, включая проблемных.</p>
+                            <div class="sitter-card__stats">
+                                <div class="stat">
+                                    <span class="stat__value">94</span>
+                                    <span class="stat__label">питомцев</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">96%</span>
+                                    <span class="stat__label">довольных</span>
+                                </div>
+                            </div>
+                            <div class="sitter-card__price">
+                                <span class="price">от 1500₽/день</span>
+                            </div>
+                            <button class="btn btn--primary" onclick="window.location.href='booking.html'">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="catalog-pagination">
+                    <button class="pagination-btn pagination-btn--prev" disabled>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="pagination-numbers">
+                        <button class="pagination-number pagination-number--active">1</button>
+                        <button class="pagination-number">2</button>
+                        <button class="pagination-number">3</button>
+                        <span class="pagination-dots">...</span>
+                        <button class="pagination-number">8</button>
+                    </div>
+                    <button class="pagination-btn pagination-btn--next">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+</body>
+
+</html>

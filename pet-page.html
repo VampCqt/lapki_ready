@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Барсик — Профиль питомца</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="pet-hero">
+            <div class="container">
+                <div class="pet-hero__content">
+                    <div class="pet-hero__image">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=300&h=300&fit=crop&crop=face" alt="Барсик">
+                    </div>
+                    <div class="pet-hero__info">
+                        <div class="pet-hero__header">
+                            <h1 class="pet-hero__name">Барсик</h1>
+                            <div class="pet-hero__badges">
+                                <span class="pet-badge pet-badge--verified">Проверен</span>
+                                <span class="pet-badge pet-badge--vaccinated">Привит</span>
+                            </div>
+                        </div>
+                        <p class="pet-hero__breed">Британская короткошерстная • 3 года</p>
+                        <div class="pet-hero__owner">
+                            <img src="assets/images/icons/ava.jpg" alt="Владелец">
+                            <div>
+                                <span class="pet-hero__owner-label">Владелец</span>
+                                <span class="pet-hero__owner-name">Анна Петрова</span>
+                            </div>
+                        </div>
+                        <div class="pet-hero__location">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Советский • Казань</span>
+                        </div>
+                    </div>
+                    <div class="pet-hero__actions">
+                        <button class="btn btn--primary btn--large" id="editPetBtn">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                            </svg>
+                            Редактировать
+                        </button>
+                        <button class="btn btn--outline btn--large" id="deletePetBtn">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;">
+                                <path d="M3 6h18"/>
+                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                            </svg>
+                            Удалить
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pet-content">
+            <div class="container">
+                <div class="pet-layout">
+                    <div class="pet-main">
+                        <div class="pet-section">
+                            <h2 class="pet-section__title">О питомце</h2>
+                            <div class="pet-section__content">
+                                <p>Барсик — дружелюбный и спокойный кот британской породы. Очень любит играть с мячиками и веревочками, но при этом не требует постоянного внимания. Отлично ладит с детьми и другими животными. Ищу надежного ситтера для временной передержки.</p>
+                                <p>Кот приучен к лотку, не портит мебель и ведет себя очень воспитанно. Любит спать на подоконнике и наблюдать за птицами. Очень чистоплотный и аккуратный. Со всем необходимым (корм, лоток, игрушки).</p>
+                            </div>
+                        </div>
+
+                        <div class="pet-section">
+                            <h2 class="pet-section__title">Характеристики</h2>
+                            <div class="pet-section__content">
+                                <div class="characteristics-grid">
+                                    <div class="characteristic-item">
+                                        <div class="characteristic-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="characteristic-item__content">
+                                            <span class="characteristic-item__label">Порода</span>
+                                            <span class="characteristic-item__value">Британская короткошерстная</span>
+                                        </div>
+                                    </div>
+                                    <div class="characteristic-item">
+                                        <div class="characteristic-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M8 2v4"/>
+                                                <path d="M16 2v4"/>
+                                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                                <path d="M3 10h18"/>
+                                            </svg>
+                                        </div>
+                                        <div class="characteristic-item__content">
+                                            <span class="characteristic-item__label">Возраст</span>
+                                            <span class="characteristic-item__value">3 года</span>
+                                        </div>
+                                    </div>
+                                    <div class="characteristic-item">
+                                        <div class="characteristic-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="characteristic-item__content">
+                                            <span class="characteristic-item__label">Пол</span>
+                                            <span class="characteristic-item__value">Мужской</span>
+                                        </div>
+                                    </div>
+                                    <div class="characteristic-item">
+                                        <div class="characteristic-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="characteristic-item__content">
+                                            <span class="characteristic-item__label">Вес</span>
+                                            <span class="characteristic-item__value">4.5 кг</span>
+                                        </div>
+                                    </div>
+                                    <div class="characteristic-item">
+                                        <div class="characteristic-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="characteristic-item__content">
+                                            <span class="characteristic-item__label">Окрас</span>
+                                            <span class="characteristic-item__value">Серо-голубой</span>
+                                        </div>
+                                    </div>
+                                    <div class="characteristic-item">
+                                        <div class="characteristic-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="characteristic-item__content">
+                                            <span class="characteristic-item__label">Стерилизация</span>
+                                            <span class="characteristic-item__value">Да</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pet-section">
+                            <h2 class="pet-section__title">Особенности ухода</h2>
+                            <div class="pet-section__content">
+                                <div class="care-requirements">
+                                    <div class="care-item">
+                                        <div class="care-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="care-item__content">
+                                            <h4>Кормление</h4>
+                                            <p>Сухой корм Royal Canin для британских кошек, 2 раза в день. Любит лакомства в виде кусочков курицы.</p>
+                                        </div>
+                                    </div>
+                                    <div class="care-item">
+                                        <div class="care-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="care-item__content">
+                                            <h4>Активность</h4>
+                                            <p>Умеренно активный. Любит играть с игрушками, но не требует длительных физических нагрузок.</p>
+                                        </div>
+                                    </div>
+                                    <div class="care-item">
+                                        <div class="care-item__icon">
+                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="care-item__content">
+                                            <h4>Медицинские особенности</h4>
+                                            <p>Привит, чипирован. Аллергии нет. Регулярно обрабатывается от паразитов.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pet-section">
+                            <h2 class="pet-section__title">Фото и видео</h2>
+                            <div class="pet-section__content">
+                                <div class="pet-gallery">
+                                    <div class="pet-gallery__main">
+                                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&h=400&fit=crop" alt="Барсик">
+                                    </div>
+                                    <div class="pet-gallery__thumbnails">
+                                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=150&h=100&fit=crop" alt="Барсик 1">
+                                        <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=150&h=100&fit=crop" alt="Барсик 2">
+                                        <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=150&h=100&fit=crop" alt="Барсик 3">
+                                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=150&h=100&fit=crop" alt="Барсик 4">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pet-sidebar">
+                        <div class="pet-card">
+                            <h3 class="pet-card__title">Статистика</h3>
+                            <div class="pet-card__content">
+                                <div class="owner-info">
+                                    <div style="width: 100%;">
+                                        <div style="display: flex; justify-content: space-between; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid #f0f0f0;">
+                                            <span style="color: #666;">Просмотров</span>
+                                            <strong>127</strong>
+                                        </div>
+                                        <div style="display: flex; justify-content: space-between; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid #f0f0f0;">
+                                            <span style="color: #666;">Заявок</span>
+                                            <strong>8</strong>
+                                        </div>
+                                        <div style="display: flex; justify-content: space-between;">
+                                            <span style="color: #666;">Рейтинг</span>
+                                            <div style="display: flex; align-items: center; gap: 4px;">
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="color: #ffc107;">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <strong>4.9</strong>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pet-card">
+                            <h3 class="pet-card__title">Медицинская информация</h3>
+                            <div class="pet-card__content">
+                                <div class="medical-info">
+                                    <div class="medical-item">
+                                        <span class="medical-item__label">Прививки</span>
+                                        <span class="medical-item__status medical-item__status--done">Актуальны</span>
+                                    </div>
+                                    <div class="medical-item">
+                                        <span class="medical-item__label">Чипирование</span>
+                                        <span class="medical-item__status medical-item__status--done">Есть</span>
+                                    </div>
+                                    <div class="medical-item">
+                                        <span class="medical-item__label">Стерилизация</span>
+                                        <span class="medical-item__status medical-item__status--done">Да</span>
+                                    </div>
+                                    <div class="medical-item">
+                                        <span class="medical-item__label">Аллергии</span>
+                                        <span class="medical-item__status medical-item__status--none">Нет</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pet-card">
+                            <h3 class="pet-card__title">График передержки</h3>
+                            <div class="pet-card__content">
+                                <div class="availability-calendar">
+                                    <div class="calendar-header">
+                                        <span>Декабрь 2024</span>
+                                    </div>
+                                    <div class="calendar-grid">
+                                        <div class="calendar-day calendar-day--available">1</div>
+                                        <div class="calendar-day calendar-day--available">2</div>
+                                        <div class="calendar-day calendar-day--booked">3</div>
+                                        <div class="calendar-day calendar-day--available">4</div>
+                                        <div class="calendar-day calendar-day--available">5</div>
+                                        <div class="calendar-day calendar-day--available">6</div>
+                                        <div class="calendar-day calendar-day--available">7</div>
+                                        <div class="calendar-day calendar-day--available">8</div>
+                                        <div class="calendar-day calendar-day--booked">9</div>
+                                        <div class="calendar-day calendar-day--available">10</div>
+                                    </div>
+                                    <div class="calendar-legend">
+                                        <div class="legend-item">
+                                            <div class="legend-dot legend-dot--available"></div>
+                                            <span>Свободен</span>
+                                        </div>
+                                        <div class="legend-item">
+                                            <div class="legend-dot legend-dot--booked"></div>
+                                            <span>На передержке</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="btn btn--outline btn--small" style="width: 100%; margin-top: 16px;">Изменить график</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Delete Pet Modal -->
+    <div class="modal" id="deletePetModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="closeModal">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            
+            <div class="modal__icon modal__icon--danger">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 6h18"/>
+                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                    <path d="M10 11v6"/>
+                    <path d="M14 11v6"/>
+                </svg>
+            </div>
+
+            <h2 class="modal__title">Удалить питомца?</h2>
+            <p class="modal__description">
+                Вы уверены, что хотите удалить профиль питомца <strong>Барсик</strong>? Это действие нельзя будет отменить. Все данные о питомце будут удалены навсегда.
+            </p>
+
+            <div class="modal__actions">
+                <button class="btn btn--outline btn--large" id="cancelDelete">Отмена</button>
+                <button class="btn btn--danger btn--large" id="confirmDelete">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;">
+                        <path d="M3 6h18"/>
+                        <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                    </svg>
+                    Удалить питомца
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+
+    <script>
+        // Delete Pet Modal
+        const deletePetBtn = document.getElementById('deletePetBtn');
+        const deletePetModal = document.getElementById('deletePetModal');
+        const closeModal = document.getElementById('closeModal');
+        const cancelDelete = document.getElementById('cancelDelete');
+        const confirmDelete = document.getElementById('confirmDelete');
+        const modalOverlay = deletePetModal.querySelector('.modal__overlay');
+
+        // Open modal
+        deletePetBtn.addEventListener('click', () => {
+            deletePetModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Close modal function
+        function closeDeleteModal() {
+            deletePetModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal handlers
+        closeModal.addEventListener('click', closeDeleteModal);
+        cancelDelete.addEventListener('click', closeDeleteModal);
+        modalOverlay.addEventListener('click', closeDeleteModal);
+
+        // Close on ESC key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && deletePetModal.classList.contains('active')) {
+                closeDeleteModal();
+            }
+        });
+
+        // Confirm delete
+        confirmDelete.addEventListener('click', () => {
+            // Here you would normally send a delete request to your backend
+            console.log('Pet deleted');
+            // Redirect to owner cabinet after deletion
+            setTimeout(() => {
+                window.location.href = 'owner-cabinet.html';
+            }, 300);
+        });
+
+        // Edit button handler
+        document.getElementById('editPetBtn').addEventListener('click', () => {
+            // Redirect to edit page or open edit modal
+            window.location.href = 'add-pet.html';
+        });
+    </script>
+</body>
+
+</html>

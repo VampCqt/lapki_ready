@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лапки — передержка и забота</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/images/favicon/paw.svg" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__wrap">
+                <div class="card card--left">
+                    <div class="card__inner">
+                        <h1 class="hero__title">Ваш надёжный партнёр в заботе о питомцах</h1>
+                        <p class="hero__lead">Сделаем всё возможное, чтобы ваш любимец чувствовал себя здоровым,
+                            счастливым и полным энергии.</p>
+                        <div class="hero__actions">
+                            <a class="btn btn--dark" href="catalog.html">Найти ситтера</a>
+                            <a class="btn btn--outline" href="booking.html">Забронировать услугу</a>
+                        </div>
+                        <div class="hero__paws" aria-hidden="true">
+                            <span class="paw"></span>
+                            <span class="paw"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card--right">
+                    <img class="hero__img" alt="Собака довольна уходом" src="assets/images/banner/banner.png" />
+
+                    <ul class="tags" aria-hidden="true">
+                        <li class="tag">с заботой</li>
+                        <li class="tag">без стрессов</li>
+                        <li class="tag">регулярные прогулки</li>
+                        <li class="tag">вкусные угощения</li>
+                        <li class="tag">ежедневные отчёты</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- О нас -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <h2 class="about__title">Почему выбирают нас?</h2>
+                        <p class="about__description">
+                            Мы — команда профессиональных ситтеров с многолетним опытом работы с животными.
+                            Наша миссия — обеспечить вашему питомцу максимальный комфорт и заботу,
+                            пока вы в отъезде или заняты важными делами.
+                        </p>
+                        <div class="about__stats">
+                            <div class="stat">
+                                <span class="stat__number">500+</span>
+                                <span class="stat__label">Довольных клиентов</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">1000+</span>
+                                <span class="stat__label">Успешных бронирований</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">4.9</span>
+                                <span class="stat__label">Средний рейтинг</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <img src="assets/images/about_us/about_dog.jpg" alt="Забота о питомцах">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Услуги -->
+        <section id="services" class="services-new">
+            <div class="container">
+                <h2 class="services-new__title">Наши услуги</h2>
+                <div class="services-new__grid">
+                    <!-- Главная карточка -->
+                    <div class="service-card-new service-card-new--featured">
+                        <div class="service-card-new__content">
+                            <h3 class="service-card-new__title">Гостиничный сервис</h3>
+                            <p class="service-card-new__description">Полный уход за вашим питомцем в домашних условиях
+                                ситтера</p>
+                            <div class="service-card-new__tags">
+                                <span class="service-tag">С любовью</span>
+                                <span class="service-tag">Комфорт</span>
+                            </div>
+                        </div>
+                        <div class="service-card-new__image">
+                            <img src="assets/images/services/7c89eb4a8a5045997e065bac3b875470-Photoroom.png"
+                                alt="Черная собака">
+                        </div>
+                        <button class="service-card-new__btn">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M12 5v14M5 12h14" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Остальные услуги -->
+                    <div class="service-card-new">
+                        <div class="service-card-new__header">
+                            <h3 class="service-card-new__title">Выгул собак</h3>
+                            <button class="service-card-new__btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M12 5v14M5 12h14" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="service-card-new__image-container">
+                            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=300&h=300&fit=crop"
+                                alt="Коричневая собака">
+                            <span class="service-card-new__badge">Популярно</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card-new">
+                        <div class="service-card-new__header">
+                            <h3 class="service-card-new__title">Вакцинация</h3>
+                            <button class="service-card-new__btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M12 5v14M5 12h14" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="service-card-new__image-container">
+                            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=300&h=300&fit=crop"
+                                alt="Рыжая собака">
+                            <span class="service-card-new__badge">Со скидкой</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card-new">
+                        <div class="service-card-new__header">
+                            <h3 class="service-card-new__title">Анализы</h3>
+                            <button class="service-card-new__btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M12 5v14M5 12h14" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="service-card-new__image-container">
+                            <img src="https://images.unsplash.com/photo-1611003228941-98852ba62227?w=300&h=300&fit=crop"
+                                alt="Собака породы бигль">
+                            <span class="service-card-new__badge">Быстро</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card-new">
+                        <div class="service-card-new__header">
+                            <h3 class="service-card-new__title">Флюорография</h3>
+                            <button class="service-card-new__btn">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <path d="M12 5v14M5 12h14" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="service-card-new__image-container">
+                            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=300&h=300&fit=crop"
+                                alt="Маленькая собака">
+                            <span class="service-card-new__badge">Безболезненно</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Как это работает -->
+        <section class="how-it-works-new">
+            <div class="container">
+                <div class="how-it-works-new__header">
+                    <span class="section-badge">Простой процесс</span>
+                    <h2 class="how-it-works-new__title">Как это работает?</h2>
+                    <p class="how-it-works-new__subtitle">Найдите идеального ситтера всего за 3 простых шага</p>
+                </div>
+
+                <div class="steps-new">
+                    <div class="step-new">
+                        <div class="step-new__icon-wrapper">
+                            <div class="step-new__icon">
+                                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="3" />
+                                    <path
+                                        d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                                </svg>
+                            </div>
+                            <div class="step-new__number">01</div>
+                        </div>
+                        <div class="step-new__content">
+                            <h3 class="step-new__title">Выберите ситтера</h3>
+                            <p class="step-new__description">Просмотрите профили проверенных ситтеров в вашем районе с
+                                отзывами и рейтингами</p>
+                            <ul class="step-new__features">
+                                <li>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                    </svg>
+                                    Проверенные профили
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                    </svg>
+                                    Реальные отзывы
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="step-new__arrow">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="step-new">
+                        <div class="step-new__icon-wrapper">
+                            <div class="step-new__icon">
+                                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                            </div>
+                            <div class="step-new__number">02</div>
+                        </div>
+                        <div class="step-new__content">
+                            <h3 class="step-new__title">Забронируйте услугу</h3>
+                            <p class="step-new__description">Укажите даты, особенности питомца и дополнительные
+                                пожелания в удобной форме</p>
+                            <ul class="step-new__features">
+                                <li>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                    </svg>
+                                    Быстрое бронирование
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                    </svg>
+                                    Гибкие даты
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="step-new__arrow">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="step-new">
+                        <div class="step-new__icon-wrapper">
+                            <div class="step-new__icon">
+                                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div class="step-new__number">03</div>
+                        </div>
+                        <div class="step-new__content">
+                            <h3 class="step-new__title">Получайте отчёты</h3>
+                            <p class="step-new__description">Ежедневно получайте фото и видео вашего питомца, будьте
+                                всегда в курсе его дел</p>
+                            <ul class="step-new__features">
+                                <li>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                    </svg>
+                                    Фото и видео
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                    </svg>
+                                    Ежедневные обновления
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="how-it-works-new__cta">
+                    <a href="catalog.html" class="btn btn--primary btn--large">
+                        Начать поиск
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" style="margin-left: 8px;">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <p class="how-it-works-new__cta-note">Присоединяйтесь к 500+ довольным клиентам</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section class="testimonials-new">
+            <div class="container">
+                <div class="testimonials-new__header">
+                    <div class="testimonials-new__header-left">
+                        <span class="section-badge">Отзывы</span>
+                        <h2 class="testimonials-new__title">Что говорят наши клиенты</h2>
+                        <p class="testimonials-new__subtitle">Более 500 довольных владельцев питомцев уже доверились нам
+                        </p>
+                    </div>
+                    <div class="testimonials-new__controls">
+                        <button class="slider-btn slider-btn--prev" aria-label="Предыдущий отзыв">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M15 18l-6-6 6-6" />
+                            </svg>
+                        </button>
+                        <button class="slider-btn slider-btn--next" aria-label="Следующий отзыв">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="testimonials-slider">
+                    <div class="testimonials-slider__wrapper">
+                        <div class="testimonials-slider__track">
+                            <!-- Отзыв 1 -->
+                            <div class="testimonial-card">
+                                <div>
+                                    <div class="testimonial-card__quote">
+                                        <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"
+                                            opacity="0.1">
+                                            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                                        </svg>
+                                    </div>
+                                    <div class="testimonial-card__rating">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                    </div>
+                                    <p class="testimonial-card__text">
+                                        "Анна — замечательный ситтер! Моя собака была в восторге от прогулок и игр.
+                                        Очень ответственная и заботливая. Каждый день получал фото и видео, всегда был в
+                                        курсе как дела у моего питомца."
+                                    </p>
+                                    <div class="testimonial-card__author">
+                                        <img src="assets/images/icons/ava.jpg" alt="Михаил">
+                                        <div class="testimonial-card__author-info">
+                                            <h4>Михаил Петров</h4>
+                                            <p>Владелец золотистого ретривера</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Отзыв 2 -->
+                            <div class="testimonial-card">
+                                <div>
+                                    <div class="testimonial-card__quote">
+                                        <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"
+                                            opacity="0.1">
+                                            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                                        </svg>
+                                    </div>
+                                    <div class="testimonial-card__rating">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                    </div>
+                                    <p class="testimonial-card__text">
+                                        "Оставила кота на неделю. Екатерина каждый день присылала фото и видео,
+                                        рассказывала как дела. Кот был доволен! Очень рекомендую этот сервис всем
+                                        владельцам питомцев."
+                                    </p>
+                                    <div class="testimonial-card__author">
+                                        <img src="assets/images/icons/ava.jpg" alt="Михаил">
+                                        <div class="testimonial-card__author-info">
+                                            <h4>Елена Смирнова</h4>
+                                            <p>Владелица британского кота</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Отзыв 3 -->
+                            <div class="testimonial-card">
+                                <div>
+                                    <div class="testimonial-card__quote">
+                                        <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"
+                                            opacity="0.1">
+                                            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                                        </svg>
+                                    </div>
+                                    <div class="testimonial-card__rating">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                    </div>
+                                    <p class="testimonial-card__text">
+                                        "Отличный сервис! Ситтеры очень профессиональные, а цены доступные. Рекомендую
+                                        всем владельцам питомцев. Моя собака была счастлива и я спокоен за нее!"
+                                    </p>
+                                    <div class="testimonial-card__author">
+                                        <img src="assets/images/icons/ava.jpg" alt="Михаил">
+                                        <div class="testimonial-card__author-info">
+                                            <h4>Дмитрий Козлов</h4>
+                                            <p>Владелец немецкой овчарки</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Отзыв 4 -->
+                            <div class="testimonial-card">
+                                <div>
+                                    <div class="testimonial-card__quote">
+                                        <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"
+                                            opacity="0.1">
+                                            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                                        </svg>
+                                    </div>
+                                    <div class="testimonial-card__rating">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                            <path
+                                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                        </svg>
+                                    </div>
+                                    <p class="testimonial-card__text">
+                                        "Прекрасный опыт! Ситтер нашла общий язык с моим французским бульдогом с первых
+                                        минут. Очень внимательная и профессиональная. Обязательно обратимся снова!"
+                                    </p>
+                                    <div class="testimonial-card__author">
+                                        <img src="assets/images/icons/ava.jpg" alt="Михаил">
+                                        <div class="testimonial-card__author-info">
+                                            <h4>Анастасия Волкова</h4>
+                                            <p>Владелица французского бульдога</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonials-slider__dots"></div>
+                </div>
+
+                <div class="testimonials-new__stats">
+                    <div class="stat-item">
+                        <div class="stat-item__number">4.9</div>
+                        <div class="stat-item__label">Средний рейтинг</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__number">500+</div>
+                        <div class="stat-item__label">Довольных клиентов</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-item__number">1000+</div>
+                        <div class="stat-item__label">Выполненных заказов</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="faq-section__header">
+                    <span class="section-badge">FAQ</span>
+                    <h2 class="faq-section__title">Часто задаваемые вопросы</h2>
+                    <p class="faq-section__subtitle">Ответы на популярные вопросы о нашем сервисе</p>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Как выбрать подходящего ситтера для моего питомца?</span>
+                            <svg class="faq-item__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Просмотрите профили ситтеров в вашем районе, изучите отзывы других владельцев питомцев и рейтинги. Обратите внимание на опыт работы, специализацию и дополнительные услуги. Вы также можете связаться с ситтером перед бронированием для обсуждения особенностей ухода за вашим питомцем.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Что включено в стоимость услуг?</span>
+                            <svg class="faq-item__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>В базовую стоимость входит уход за питомцем согласно выбранной услуге (прогулки, кормление, игры). Ситтер ежедневно присылает фото и видео отчеты. Дополнительные услуги, такие как груминг или ветеринарная помощь, оплачиваются отдельно и обсуждаются индивидуально.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Как проверяются ситтеры?</span>
+                            <svg class="faq-item__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Все ситтеры проходят тщательную проверку: верификацию документов, собеседование и проверку опыта работы с животными. Мы также проверяем рекомендации и наличие необходимых сертификатов. Каждый ситтер имеет рейтинг, основанный на реальных отзывах клиентов.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Можно ли отменить бронирование?</span>
+                            <svg class="faq-item__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Да, вы можете отменить бронирование бесплатно за 48 часов до начала услуги. При отмене менее чем за 48 часов взимается комиссия 30% от стоимости. В случае форс-мажорных обстоятельств рассматриваются индивидуально.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Что делать в случае экстренной ситуации?</span>
+                            <svg class="faq-item__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>У каждого ситтера есть контакты ближайших ветеринарных клиник, а также ваши контактные данные для экстренной связи. В случае необходимости ситтер незамедлительно свяжется с вами и окажет первую помощь питомцу. Мы также предоставляем круглосуточную поддержку клиентов.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Как стать ситтером?</span>
+                            <svg class="faq-item__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Для того чтобы стать ситтером, заполните форму регистрации на нашем сайте. После этого пройдет проверка ваших документов и собеседование. Необходим опыт работы с животными и искренняя любовь к питомцам. После успешного прохождения проверки вы сможете принимать заявки от клиентов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-new">
+            <div class="cta-new__bg"></div>
+            <div class="container">
+                <div class="cta-new__content">
+                    <div class="cta-new__icon">
+                        <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z" />
+                        </svg>
+                    </div>
+                    <h2 class="cta-new__title">Готовы найти идеального ситтера?</h2>
+                    <p class="cta-new__description">Присоединяйтесь к тысячам довольных владельцев питомцев. Начните
+                        поиск прямо сейчас и найдите проверенного ситтера в вашем районе!</p>
+
+                    <div class="cta-new__features">
+                        <div class="cta-feature">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            <span>Проверенные ситтеры</span>
+                        </div>
+                        <div class="cta-feature">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            <span>Доступные цены</span>
+                        </div>
+                        <div class="cta-feature">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                            </svg>
+                            <span>Гарантия качества</span>
+                        </div>
+                    </div>
+
+                    <div class="cta-new__actions">
+                        <a class="btn btn--primary btn--large" href="catalog.html">
+                            <span>Начать поиск</span>
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a class="btn btn--outline-white btn--large" href="sitter-registration.html">
+                            <span>Стать ситтером</span>
+                        </a>
+                    </div>
+
+                    <p class="cta-new__note">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+                        </svg>
+                        Безопасно и надежно
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+
+    <script>
+        // Testimonials Slider
+        class TestimonialsSlider {
+            constructor() {
+                this.slider = document.querySelector('.testimonials-slider');
+                if (!this.slider) return;
+
+                this.track = this.slider.querySelector('.testimonials-slider__track');
+                this.cards = this.slider.querySelectorAll('.testimonial-card');
+                this.dotsContainer = this.slider.querySelector('.testimonials-slider__dots');
+                this.prevBtn = document.querySelector('.slider-btn--prev');
+                this.nextBtn = document.querySelector('.slider-btn--next');
+
+                this.currentIndex = 0;
+                this.cardWidth = 0;
+                this.cardsPerView = 1;
+
+                this.init();
+            }
+
+            init() {
+                this.createDots();
+                this.calculateDimensions();
+                this.attachEventListeners();
+                this.updateSlider();
+
+                // Auto-slide every 5 seconds
+                this.autoSlideInterval = setInterval(() => this.next(), 5000);
+            }
+
+            calculateDimensions() {
+                const containerWidth = this.slider.offsetWidth;
+
+                if (window.innerWidth >= 1024) {
+                    this.cardsPerView = 3;
+                } else if (window.innerWidth >= 768) {
+                    this.cardsPerView = 2;
+                } else {
+                    this.cardsPerView = 1;
+                }
+
+                this.cardWidth = containerWidth / this.cardsPerView;
+                this.maxIndex = Math.max(0, this.cards.length - this.cardsPerView);
+            }
+
+            createDots() {
+                this.dotsContainer.innerHTML = '';
+                this.cards.forEach((_, index) => {
+                    const dot = document.createElement('button');
+                    dot.classList.add('slider-dot');
+                    dot.setAttribute('aria-label', `Перейти к отзыву ${index + 1}`);
+                    dot.addEventListener('click', () => this.goToSlide(index));
+                    this.dotsContainer.appendChild(dot);
+                });
+            }
+
+            attachEventListeners() {
+                this.prevBtn.addEventListener('click', () => {
+                    this.prev();
+                    this.resetAutoSlide();
+                });
+
+                this.nextBtn.addEventListener('click', () => {
+                    this.next();
+                    this.resetAutoSlide();
+                });
+
+                window.addEventListener('resize', () => {
+                    this.calculateDimensions();
+                    this.updateSlider();
+                });
+
+                // Touch events for mobile swipe
+                let startX = 0;
+                let currentX = 0;
+                let isDragging = false;
+
+                this.track.addEventListener('touchstart', (e) => {
+                    startX = e.touches[0].clientX;
+                    isDragging = true;
+                    this.track.style.transition = 'none';
+                });
+
+                this.track.addEventListener('touchmove', (e) => {
+                    if (!isDragging) return;
+                    currentX = e.touches[0].clientX;
+                    const diff = currentX - startX;
+                    const translateX = -this.currentIndex * this.cardWidth + diff;
+                    this.track.style.transform = `translateX(${translateX}px)`;
+                });
+
+                this.track.addEventListener('touchend', () => {
+                    if (!isDragging) return;
+                    isDragging = false;
+                    this.track.style.transition = 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
+
+                    const diff = currentX - startX;
+                    if (Math.abs(diff) > 50) {
+                        if (diff > 0) {
+                            this.prev();
+                        } else {
+                            this.next();
+                        }
+                    } else {
+                        this.updateSlider();
+                    }
+                    this.resetAutoSlide();
+                });
+            }
+
+            updateSlider() {
+                const translateX = -this.currentIndex * this.cardWidth;
+                this.track.style.transform = `translateX(${translateX}px)`;
+
+                // Update dots
+                const dots = this.dotsContainer.querySelectorAll('.slider-dot');
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === this.currentIndex);
+                });
+
+                // Update buttons state
+                this.prevBtn.disabled = this.currentIndex === 0;
+                this.nextBtn.disabled = this.currentIndex >= this.maxIndex;
+            }
+
+            prev() {
+                if (this.currentIndex > 0) {
+                    this.currentIndex--;
+                    this.updateSlider();
+                }
+            }
+
+            next() {
+                if (this.currentIndex < this.maxIndex) {
+                    this.currentIndex++;
+                } else {
+                    this.currentIndex = 0; // Loop back to start
+                }
+                this.updateSlider();
+            }
+
+            goToSlide(index) {
+                this.currentIndex = Math.min(index, this.maxIndex);
+                this.updateSlider();
+                this.resetAutoSlide();
+            }
+
+            resetAutoSlide() {
+                clearInterval(this.autoSlideInterval);
+                this.autoSlideInterval = setInterval(() => this.next(), 5000);
+            }
+        }
+
+        // Initialize slider when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => new TestimonialsSlider());
+        } else {
+            new TestimonialsSlider();
+        }
+
+        // FAQ Accordion
+        class FAQAccordion {
+            constructor() {
+                this.items = document.querySelectorAll('.faq-item');
+                if (!this.items.length) return;
+                
+                this.init();
+            }
+
+            init() {
+                this.items.forEach(item => {
+                    const question = item.querySelector('.faq-item__question');
+                    
+                    question.addEventListener('click', () => {
+                        this.toggleItem(item);
+                    });
+                });
+            }
+
+            toggleItem(item) {
+                const isActive = item.classList.contains('active');
+                
+                // Закрываем все остальные элементы (опционально)
+                // Если хотите, чтобы открывалось несколько - уберите эти строки
+                this.items.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                
+                // Переключаем текущий элемент
+                item.classList.toggle('active', !isActive);
+            }
+        }
+
+        // Initialize FAQ when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => new FAQAccordion());
+        } else {
+            new FAQAccordion();
+        }
+    </script>
+</body>
+
+</html>

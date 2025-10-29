@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Админ-панель — Лапки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header will be injected here -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="admin-hero">
+            <div class="container">
+                <div class="admin-hero__content">
+                    <div class="admin-hero__info">
+                        <h1 class="admin-hero__title">Админ-панель</h1>
+                        <p class="admin-hero__subtitle">Управление платформой и пользователями</p>
+                    </div>
+                    <div class="admin-hero__stats">
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">1,247</span>
+                                <span class="stat-card__label">Пользователей</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">3,456</span>
+                                <span class="stat-card__label">Бронирований</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                </svg>
+                            </div>
+                            <div class="stat-card__content">
+                                <span class="stat-card__value">2.1M₽</span>
+                                <span class="stat-card__label">Общий оборот</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="admin-content">
+            <div class="container">
+                <div class="admin-layout">
+                    <div class="admin-sidebar">
+                        <nav class="admin-nav">
+                            <a href="#dashboard" class="admin-nav__item admin-nav__item--active">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7"/>
+                                    <rect x="14" y="3" width="7" height="7"/>
+                                    <rect x="14" y="14" width="7" height="7"/>
+                                    <rect x="3" y="14" width="7" height="7"/>
+                                </svg>
+                                <span>Дашборд</span>
+                            </a>
+                            <a href="#users" class="admin-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>Пользователи</span>
+                            </a>
+                            <a href="#sitters" class="admin-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/>
+                                </svg>
+                                <span>Ситтеры</span>
+                            </a>
+                            <a href="#bookings" class="admin-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M8 2v4"/>
+                                    <path d="M16 2v4"/>
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <path d="M3 10h18"/>
+                                </svg>
+                                <span>Бронирования</span>
+                            </a>
+                            <a href="#reviews" class="admin-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span>Отзывы</span>
+                            </a>
+                            <a href="#analytics" class="admin-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 20V10"/>
+                                    <path d="M12 20V4"/>
+                                    <path d="M6 20v-6"/>
+                                </svg>
+                                <span>Аналитика</span>
+                            </a>
+                            <a href="#settings" class="admin-nav__item">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                                </svg>
+                                <span>Настройки</span>
+                            </a>
+                        </nav>
+                    </div>
+
+                    <div class="admin-main">
+                        <div class="admin-section" id="dashboard">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Общая статистика</h2>
+                                <div class="date-range">
+                                    <button class="date-btn date-btn--active">Сегодня</button>
+                                    <button class="date-btn">Неделя</button>
+                                    <button class="date-btn">Месяц</button>
+                                </div>
+                            </div>
+                            <div class="stats-grid">
+                                <div class="stat-card-large">
+                                    <div class="stat-card-large__header">
+                                        <h3>Новые пользователи</h3>
+                                        <span class="stat-change stat-change--positive">+12%</span>
+                                    </div>
+                                    <div class="stat-card-large__value">47</div>
+                                    <div class="stat-card-large__chart">
+                                        <div class="mini-chart">
+                                            <div class="chart-bar" style="height: 60%"></div>
+                                            <div class="chart-bar" style="height: 80%"></div>
+                                            <div class="chart-bar" style="height: 45%"></div>
+                                            <div class="chart-bar" style="height: 90%"></div>
+                                            <div class="chart-bar" style="height: 70%"></div>
+                                            <div class="chart-bar" style="height: 85%"></div>
+                                            <div class="chart-bar" style="height: 95%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="stat-card-large">
+                                    <div class="stat-card-large__header">
+                                        <h3>Активные бронирования</h3>
+                                        <span class="stat-change stat-change--positive">+8%</span>
+                                    </div>
+                                    <div class="stat-card-large__value">156</div>
+                                    <div class="stat-card-large__chart">
+                                        <div class="mini-chart">
+                                            <div class="chart-bar" style="height: 40%"></div>
+                                            <div class="chart-bar" style="height: 65%"></div>
+                                            <div class="chart-bar" style="height: 55%"></div>
+                                            <div class="chart-bar" style="height: 75%"></div>
+                                            <div class="chart-bar" style="height: 60%"></div>
+                                            <div class="chart-bar" style="height: 80%"></div>
+                                            <div class="chart-bar" style="height: 70%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="stat-card-large">
+                                    <div class="stat-card-large__header">
+                                        <h3>Доход</h3>
+                                        <span class="stat-change stat-change--positive">+15%</span>
+                                    </div>
+                                    <div class="stat-card-large__value">89,500₽</div>
+                                    <div class="stat-card-large__chart">
+                                        <div class="mini-chart">
+                                            <div class="chart-bar" style="height: 30%"></div>
+                                            <div class="chart-bar" style="height: 50%"></div>
+                                            <div class="chart-bar" style="height: 45%"></div>
+                                            <div class="chart-bar" style="height: 70%"></div>
+                                            <div class="chart-bar" style="height: 55%"></div>
+                                            <div class="chart-bar" style="height: 85%"></div>
+                                            <div class="chart-bar" style="height: 100%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-section" id="users" style="display: none;">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Пользователи</h2>
+                                <div class="admin-actions">
+                                    <button class="btn btn--outline">Экспорт</button>
+                                    <button class="btn btn--primary">Добавить пользователя</button>
+                                </div>
+                            </div>
+                            <div class="admin-table">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>ID</th>
+                                            <th>Имя</th>
+                                            <th>Email</th>
+                                            <th>Тип</th>
+                                            <th>Статус</th>
+                                            <th>Дата регистрации</th>
+                                            <th>Действия</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>#001</td>
+                                            <td>
+                                                <div class="user-info">
+                                                    <img src="assets/images/icons/ava.jpg" alt="Анна">
+                                                    <span>Анна Петрова</span>
+                                                </div>
+                                            </td>
+                                            <td>anna@email.com</td>
+                                            <td><span class="user-type user-type--sitter">Ситтер</span></td>
+                                            <td><span class="status status--active">Активен</span></td>
+                                            <td>15.12.2024</td>
+                                            <td>
+                                                <div class="table-actions">
+                                                    <button class="action-btn">Редактировать</button>
+                                                    <button class="action-btn action-btn--danger">Заблокировать</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#002</td>
+                                            <td>
+                                                <div class="user-info">
+                                                    <img src="assets/images/icons/ava.jpg" alt="Анна">
+                                                    <span>Михаил Соколов</span>
+                                                </div>
+                                            </td>
+                                            <td>mikhail@email.com</td>
+                                            <td><span class="user-type user-type--owner">Владелец</span></td>
+                                            <td><span class="status status--active">Активен</span></td>
+                                            <td>14.12.2024</td>
+                                            <td>
+                                                <div class="table-actions">
+                                                    <button class="action-btn">Редактировать</button>
+                                                    <button class="action-btn action-btn--danger">Заблокировать</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#003</td>
+                                            <td>
+                                                <div class="user-info">
+                                                    <img src="assets/images/icons/ava.jpg" alt="Анна">
+                                                    <span>Елена Волкова</span>
+                                                </div>
+                                            </td>
+                                            <td>elena@email.com</td>
+                                            <td><span class="user-type user-type--sitter">Ситтер</span></td>
+                                            <td><span class="status status--blocked">Заблокирован</span></td>
+                                            <td>13.12.2024</td>
+                                            <td>
+                                                <div class="table-actions">
+                                                    <button class="action-btn">Редактировать</button>
+                                                    <button class="action-btn action-btn--success">Разблокировать</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="admin-section" id="sitters" style="display: none;">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Ситтеры</h2>
+                                <div class="admin-actions">
+                                    <button class="btn btn--outline">Экспорт</button>
+                                    <button class="btn btn--primary">Добавить ситтера</button>
+                                </div>
+                            </div>
+                            <div class="sitters-grid">
+                                <div class="sitter-admin-card">
+                                    <div class="sitter-admin-card__image">
+                                        <img src="assets/images/icons/ava.jpg" alt="Анна">
+                                        <div class="sitter-admin-card__status sitter-admin-card__status--verified">Проверен</div>
+                                    </div>
+                                    <div class="sitter-admin-card__content">
+                                        <h3>Анна Петрова</h3>
+                                        <p>anna@email.com</p>
+                                        <div class="sitter-admin-card__stats">
+                                            <div class="stat">
+                                                <span class="stat__value">127</span>
+                                                <span class="stat__label">Услуг</span>
+                                            </div>
+                                            <div class="stat">
+                                                <span class="stat__value">4.9</span>
+                                                <span class="stat__label">Рейтинг</span>
+                                            </div>
+                                        </div>
+                                        <div class="sitter-admin-card__actions">
+                                            <button class="btn btn--outline btn--small">Редактировать</button>
+                                            <button class="btn btn--primary btn--small">Профиль</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-section" id="bookings" style="display: none;">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Бронирования</h2>
+                                <div class="admin-actions">
+                                    <button class="btn btn--outline">Экспорт</button>
+                                    <button class="btn btn--primary">Фильтры</button>
+                                </div>
+                            </div>
+                            <div class="bookings-stats">
+                                <div class="booking-stat">
+                                    <span class="booking-stat__label">Всего бронирований</span>
+                                    <span class="booking-stat__value">3,456</span>
+                                </div>
+                                <div class="booking-stat">
+                                    <span class="booking-stat__label">Активные</span>
+                                    <span class="booking-stat__value">156</span>
+                                </div>
+                                <div class="booking-stat">
+                                    <span class="booking-stat__label">Завершенные</span>
+                                    <span class="booking-stat__value">3,200</span>
+                                </div>
+                                <div class="booking-stat">
+                                    <span class="booking-stat__label">Отмененные</span>
+                                    <span class="booking-stat__value">100</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-section" id="reviews" style="display: none;">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Отзывы</h2>
+                                <div class="admin-actions">
+                                    <button class="btn btn--outline">Экспорт</button>
+                                    <button class="btn btn--primary">Модерация</button>
+                                </div>
+                            </div>
+                            <div class="reviews-stats">
+                                <div class="review-stat">
+                                    <span class="review-stat__label">Всего отзывов</span>
+                                    <span class="review-stat__value">1,247</span>
+                                </div>
+                                <div class="review-stat">
+                                    <span class="review-stat__label">Средний рейтинг</span>
+                                    <span class="review-stat__value">4.8</span>
+                                </div>
+                                <div class="review-stat">
+                                    <span class="review-stat__label">На модерации</span>
+                                    <span class="review-stat__value">23</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-section" id="analytics" style="display: none;">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Аналитика</h2>
+                                <div class="date-range">
+                                    <button class="date-btn date-btn--active">Сегодня</button>
+                                    <button class="date-btn">Неделя</button>
+                                    <button class="date-btn">Месяц</button>
+                                </div>
+                            </div>
+                            <div class="analytics-charts">
+                                <div class="chart-container">
+                                    <h3>График регистраций</h3>
+                                    <div class="chart-placeholder">
+                                        <p>График регистраций пользователей</p>
+                                    </div>
+                                </div>
+                                <div class="chart-container">
+                                    <h3>График бронирований</h3>
+                                    <div class="chart-placeholder">
+                                        <p>График количества бронирований</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-section" id="settings" style="display: none;">
+                            <div class="admin-section__header">
+                                <h2 class="admin-section__title">Настройки системы</h2>
+                            </div>
+                            <div class="settings-grid">
+                                <div class="setting-card">
+                                    <h3>Общие настройки</h3>
+                                    <div class="setting-item">
+                                        <label class="setting-label">Название платформы</label>
+                                        <input type="text" class="setting-input" value="Лапки">
+                                    </div>
+                                    <div class="setting-item">
+                                        <label class="setting-label">Комиссия платформы (%)</label>
+                                        <input type="number" class="setting-input" value="15">
+                                    </div>
+                                </div>
+                                <div class="setting-card">
+                                    <h3>Уведомления</h3>
+                                    <div class="setting-item">
+                                        <label class="setting-checkbox">
+                                            <input type="checkbox" checked>
+                                            <span>Email уведомления</span>
+                                        </label>
+                                    </div>
+                                    <div class="setting-item">
+                                        <label class="setting-checkbox">
+                                            <input type="checkbox" checked>
+                                            <span>SMS уведомления</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected here -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/footer.js"></script>
+
+    <script>
+        // Простая навигация по разделам
+        document.querySelectorAll('.admin-nav__item').forEach(item => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Убираем активный класс у всех элементов
+                document.querySelectorAll('.admin-nav__item').forEach(nav => nav.classList.remove('admin-nav__item--active'));
+                // Добавляем активный класс к текущему элементу
+                item.classList.add('admin-nav__item--active');
+                
+                // Скрываем все разделы
+                document.querySelectorAll('.admin-section').forEach(section => {
+                    section.style.display = 'none';
+                });
+                
+                // Показываем нужный раздел
+                const targetId = item.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    targetSection.style.display = 'block';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
